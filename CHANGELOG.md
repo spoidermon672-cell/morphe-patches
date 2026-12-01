@@ -1,3 +1,9 @@
+## [2.5.0](https://github.com/spoidermon672-cell/morphe-patches/compare/v2.4.0...v2.5.0) (2026-12-01)
+
+### ✨ New Features
+
+* use PipeLoad-style streams for in-app downloads ([a53d6db](https://github.com/spoidermon672-cell/morphe-patches/commit/a53d6dbb51aa89ca8d140d1a06036b8c7b258fed))
+
 ## [2.5.0-dev.7](https://github.com/MorpheApp/morphe-patches/compare/v2.5.0-dev.6...v2.5.0-dev.7) (2026-11-30)
 
 ### ✨ New Features

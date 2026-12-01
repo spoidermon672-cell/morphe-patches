@@ -513,6 +513,26 @@ public enum ClientType {
             VISIONOS_1_06.requirePoToken,
             VISIONOS_1_06.requireSABR,
             "visionOS 1.06 AV1"
+    ),
+    /** Client used by PipeLoad's pinned NewPipeExtractor for downloads. */
+    VISIONOS_PIPELOAD(
+            VISIONOS_1_03.id,
+            VISIONOS_1_03.clientName,
+            VISIONOS_1_03.deviceMake,
+            VISIONOS_1_03.deviceModel,
+            VISIONOS_1_03.osName,
+            "26.6.0.23O770",
+            "1.04",
+            "MOBILE",
+            "com.google.visionos.youtube/1.04(RealityDevice17,1; U; CPU visionOS 26_6_0 like Mac OS X; US)",
+            VISIONOS_1_03.canLogin,
+            VISIONOS_1_03.requireLogin,
+            VISIONOS_1_03.supportsMultiAudioTracks,
+            VISIONOS_1_03.supportsVRImmersiveMode,
+            VISIONOS_1_03.requireJS,
+            VISIONOS_1_03.requirePoToken,
+            VISIONOS_1_03.requireSABR,
+            "visionOS PipeLoad"
     );
 
     /**

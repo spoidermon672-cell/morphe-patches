@@ -10,6 +10,8 @@
 
 package app.morphe.extension.shared.spoof.requests;
 
+import android.net.Uri;
+
 import androidx.annotation.Nullable;
 
 import org.json.JSONException;
@@ -72,7 +74,8 @@ public final class PlayerRoutes {
 
     static String createInnertubeBody(ClientType clientType,
                                       String videoId,
-                                      @Nullable String visitorId) {
+                                      @Nullable String visitorId,
+                                      @Nullable String contentPlaybackNonce) {
         JSONObject innerTubeBody = new JSONObject();
 
         try {
@@ -87,6 +90,9 @@ public final class PlayerRoutes {
             }
             client.put("clientName", clientType.clientName);
             client.put("clientVersion", clientType.clientVersion);
+            if (contentPlaybackNonce != null) {
+                client.put("clientScreen", "WATCH");
+            }
             if (Utils.isNotEmpty(visitorId)) {
                 client.put("visitorData", visitorId);
             }
@@ -116,6 +122,9 @@ public final class PlayerRoutes {
                 innerTubeBody.put("contentCheckOk", true);
                 innerTubeBody.put("racyCheckOk", true);
                 innerTubeBody.put("videoId", videoId);
+                if (contentPlaybackNonce != null) {
+                    innerTubeBody.put("cpn", contentPlaybackNonce);
+                }
             } else {
                 JSONObject playerRequest = new JSONObject();
                 playerRequest.put("contentCheckOk", true);
@@ -177,7 +186,7 @@ public final class PlayerRoutes {
     }
 
     static HttpURLConnection getPlayerResponseConnectionFromRoute(ClientType clientType) throws IOException {
-        return getPlayerResponseConnectionFromRoute(clientType, false, false);
+        return getPlayerResponseConnectionFromRoute(clientType, false, false, null, null);
     }
 
     /**
@@ -185,9 +194,14 @@ public final class PlayerRoutes {
      */
     static HttpURLConnection getPlayerResponseConnectionFromRoute(ClientType clientType,
                                                                   boolean includeVideoDetails,
-                                                                  boolean webSignIn) throws IOException {
+                                                                  boolean webSignIn,
+                                                                  String videoId,
+                                                                  String contentPlaybackNonce) throws IOException {
         Route.CompiledRoute route;
-        if (!clientType.usePlayerEndpoint) {
+        if (contentPlaybackNonce != null) {
+            route = new Route(Route.Method.POST, "player?alt=proto&prettyPrint=false&t="
+                    + PipeLoadStreams.newNonce(9) + "&id=" + Uri.encode(videoId)).compile();
+        } else if (!clientType.usePlayerEndpoint) {
             route = includeVideoDetails
                     ? GET_REEL_STREAMING_DATA_WITH_DETAILS
                     : GET_REEL_STREAMING_DATA;
