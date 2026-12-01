@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Aktiver lyd/videobryter</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Prøv å bytte lydsporversjon og offisiell musikkvideo</string>
+  <string name="morphe_music_audio_video_switch_no_video">Ingen musikkvideo funnet for denne sangen</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Ingen sang funnet for denne musikkvideoen</string>
   <string name="morphe_music_auto_song_version_title">Spill alltid sangversjonen</string>
   <string name="morphe_music_auto_song_version_summary">Erstatter offisielle musikkvideoer i køen med den matchende sangen. Krever at app-innstillingen \"Ikke spill av musikkvideoer\" er på. Spor uten en nøyaktig match forblir uendret</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Nødvendige informasjonskapsler: SID, HSID, SSID, SAPISID, __Secure-1PAPISID, __
   <string name="morphe_music_lyrics_mediasession_summary">Viser gjeldende linje på låsskjermen, Android Auto og Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Vis minispillertekster</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Viser gjeldende linje i miniavspilleren, med spor flyttet til underteksten</string>
+  <string name="morphe_music_lyrics_player_live_title">Vis sangtekst i sanntid under sporetittelen</string>
+  <string name="morphe_music_lyrics_player_live_summary">Viser en synkronisert enkeltlinje karaoke-forhåndsvisning under sangtittelen og artisten. Følger kun aktiv oversettelse, kun romanisering eller dobbel modus</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Henter sangtekst</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Sangen starter</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Musikk starter</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Starter snart</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumental pause</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Musikkpause</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interlude</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Tekst sluttet</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Slutt på tekst</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumental outro</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format for sangtittel/artist</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Formatet på sporet som vises sammen med sangteksten i minispilleren og MediaSession. {t} er tittelen, {a} er artisten og {v} er versjonen, slik som akustisk, når kilden til sangteksten oppgir dette. Tekst mellom to kolon vises bare når hver variabel inni har en verdi; skriv \\: for et vanlig kolon. Hver linje vises etter tur, og skifter når sangteksten endres</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format for sangtekstlinje</string>

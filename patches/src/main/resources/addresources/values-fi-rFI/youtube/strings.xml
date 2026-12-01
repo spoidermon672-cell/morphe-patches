@@ -119,9 +119,9 @@ Muutoksia ovat muun muassa:
 • Shorts-hyllyt saattavat edelleen näyttää julkaisuaikoja
 • Ei toimi ajoneuvo-käyttöliittymäasettelussa"</string>
   <string name="morphe_hide_video_thumbnail_title">Piilota videon pikkukuva</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Piilota videoiden tunnisteet</string>
-  <string name="morphe_hide_video_labels_summary">Piilottaa tunnisteet, kuten \'Automaattisesti dubattu\' / \'Dubattu\', \'Ansaitsee palkkion\', \'Kohuttu\', \'Muut katsoivat myös\', \'tuote(t)\' ja \'Saatat myös pitää\'</string>
+  <string name="morphe_hide_video_labels_summary">Piilottaa tunnisteet, kuten \'Automaattisesti dubattu\' / \'Dubattu\', \'Ansaitsee palkkion\', \'Kohuttu\', \'Uusi\', \'Muut katsoivat myös\', \'tuote(t)\' ja \'Saatat myös pitää\'</string>
   <string name="morphe_hide_view_count_title">Piilota katselukerrat</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Rajoitukset:
@@ -1419,6 +1419,9 @@ Auton asettelu
   <string name="morphe_change_start_page_entry_your_clips">Omat klipit</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Poista Shorts-soittimen jatkaminen käytöstä käynnistyksessä</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Salli vieritys incognito-tilassa</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Näyttää suositeltuja Shorts-videoita incognito-tilassa käyttämättä katseluhistoriaasi</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shortsien avaustapa</string>
   <string name="morphe_shorts_player_type_shorts">Shorts-soitin</string>

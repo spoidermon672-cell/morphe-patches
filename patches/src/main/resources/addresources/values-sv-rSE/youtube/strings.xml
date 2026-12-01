@@ -119,9 +119,9 @@ Vissa serverbaserade layouts kanske inte återgår.
 • Shorts-hyllor kan fortfarande visa uppladdningstider
 • Fungerar inte med billayouten"</string>
   <string name="morphe_hide_video_thumbnail_title">Dölj videominiatyr</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Dölj videoetiketter</string>
-  <string name="morphe_hide_video_labels_summary">Döljer etiketter som \'Automatiskt dubbad\' / \'Dubbad\', \'Tjänar provision\', \'Hypad\', \'Andra tittade också på\', \'produkt(er)\' och \'Du kanske också gillar\'</string>
+  <string name="morphe_hide_video_labels_summary">Döljer etiketter som \"Autodubbad\" / \"Dubbad\", \"Tjänar provision\", \"Hypad\", \"Ny\", \"Andra har även tittat på\", \"produkt(er)\" och \"Detta kan du också gilla\"</string>
   <string name="morphe_hide_view_count_title">Dölj antal visningar</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Begränsningar:
@@ -1419,6 +1419,9 @@ Billayout
   <string name="morphe_change_start_page_entry_your_clips">Dina klipp</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Inaktivera återupptagning vid start</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Aktivera skrollning i inkognitoläge</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Visar rekommenderade Shorts i inkognitoläge, utan att använda din visningshistorik</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Öppna Shorts-videor med</string>
   <string name="morphe_shorts_player_type_shorts">Shorts-spelare</string>

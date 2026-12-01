@@ -119,9 +119,9 @@ Modificările includ:
 • Secțiunile Shorts pot afișa în continuare orele de încărcare
 • Nu funcționează cu layout-ul auto"</string>
   <string name="morphe_hide_video_thumbnail_title">Ascunde miniatura video</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Ascunde etichetele video</string>
-  <string name="morphe_hide_video_labels_summary">Ascunde etichete precum \'Auto-dublat\' / \'Dublat\', \'Primește comision\', \'Popular\', \'Vizionat și de alții\', \'produs(e)\' și \'Ți-ar putea plăcea\'</string>
+  <string name="morphe_hide_video_labels_summary">Ascunde etichete precum \"Dublat automat\" / \"Dublat\", \"Câștigă comision\", \"Promovat\", \"Nou\", \"Alții au mai vizionat\", \"produs(e)\" și \"S-ar putea să te intereseze și\"</string>
   <string name="morphe_hide_view_count_title">Ascunde numărul de vizualizări</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Limitări:
@@ -1419,6 +1419,9 @@ Aspect pentru automotive
   <string name="morphe_change_start_page_entry_your_clips">Clipurile tale</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Dezactivează reluarea la pornire</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Activarea derulării în mod incognito</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Afișează Shorts recomandate în modul incognito, fără a utiliza istoricul de vizionare</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Deschide Shorts cu</string>
   <string name="morphe_shorts_player_type_shorts">Player Shorts</string>

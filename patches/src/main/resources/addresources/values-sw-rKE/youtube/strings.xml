@@ -119,9 +119,9 @@ Mabadiliko ni pamoja na:
 • Rafu za Shorts bado zinaweza kuonyesha muda wa kupakia
 • Haifanyi kazi na mpangilio wa gari"</string>
   <string name="morphe_hide_video_thumbnail_title">Ficha picha ya awali ya video</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Ficha lebo za video</string>
-  <string name="morphe_hide_video_labels_summary">Huficha lebo kama \'Imetafsiriwa kiotomatiki\' / \'Imetafsiriwa\', \'Hupata kamisheni\', \'Yenye msisimko\', \'Watu pia walitazama\', \'bidhaa\' na \'Unaweza pia kupenda\'</string>
+  <string name="morphe_hide_video_labels_summary">Huficha lebo kama \'Imeongezewa sauti kiotomatiki\' / \'Imeongezewa sauti\', \'Hupata kamisheni\', \'Imetangazwa\', \'Mpya\', \'Watu pia walitazama\', \'bidhaa(s)\' na \'Unaweza pia kupenda\'</string>
   <string name="morphe_hide_view_count_title">Ficha idadi ya utazamaji</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Vikomo:
@@ -1419,6 +1419,9 @@ Mpangilio wa Automotive
   <string name="morphe_change_start_page_entry_your_clips">Vipande vyako</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Zima kuendelea pale programu inapoanza</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Washa usukizaji katika hali ya incognito</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Inaonyesha Shorts zinazopendekezwa ukiwa katika hali ya incognito, bila kutumia historia yako ya kutazama</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Fungua Shorts kwa</string>
   <string name="morphe_shorts_player_type_shorts">Kicheza Shorts</string>

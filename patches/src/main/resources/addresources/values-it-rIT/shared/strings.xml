@@ -56,6 +56,13 @@ Second \"item\" text"</string>
   <string name="morphe_settings_name_custom_item">Personalizzato</string>
   <string name="morphe_settings_name_custom_item_hint">Inserisci un nome</string>
   <string name="morphe_settings_name_empty_warning">Il nome non può essere vuoto</string>
+  <string name="morphe_settings_new_indicator_days_title">Evidenzia nuove impostazioni</string>
+  <string name="morphe_settings_new_indicator_days_summary">Numero di giorni in cui viene mostrato un punto accanto alle impostazioni e alle opzioni aggiunte da un aggiornamento</string>
+  <string name="morphe_settings_new_indicator_days_off">Spento</string>
+  <string name="morphe_settings_new_indicator_clear_title">Segna tutte le impostazioni come viste</string>
+  <string name="morphe_settings_new_indicator_clear_summary">Rimuove il punto da tutte le nuove impostazioni e opzioni</string>
+  <string name="morphe_settings_new_indicator_clear_dialog_title">Segnare tutte le impostazioni come viste?</string>
+  <string name="morphe_settings_new_indicator_clear_dialog_message">Il punto viene rimosso da tutte le nuove impostazioni e opzioni. Le impostazioni aggiunte da aggiornamenti futuri rimarranno comunque evidenziate.</string>
   <string name="morphe_show_menu_icons_title">Mostra le icone delle impostazioni di Morphe</string>
   <string name="morphe_settings_menu_copy_path">Copiato: %s</string>
   <string name="morphe_language_title">Lingua di Morphe</string>

@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">فعال‌سازی تعویض صدا/ویدئو</string>
   <string name="morphe_music_enable_audio_video_switch_summary">تلاش برای جابه‌جایی بین نسخهٔ ترک صوتی و موزیک‌ویدئوی رسمی</string>
+  <string name="morphe_music_audio_video_switch_no_video">هیچ موزیک ویدئویی برای این آهنگ یافت نشد</string>
+  <string name="morphe_music_audio_video_switch_no_audio">هیچ آهنگی برای این موزیک ویدئو یافت نشد</string>
   <string name="morphe_music_auto_song_version_title">همیشه پخش نسخه آهنگ</string>
   <string name="morphe_music_auto_song_version_summary">ویدیوهای رسمی موسیقی در صف را با آهنگ متناظر جایگزین می‌کند. این قابلیت نیازمند فعال بودن تنظیمات اپلیکیشن «پخش نکردن ویدیوهای موسیقی» است. آهنگ‌هایی که تطابق دقیق ندارند، بدون تغییر باقی می‌مانند</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">نمایش خط فعلی در صفحه قفل، اندروید اتو و بلوتوث</string>
   <string name="morphe_music_lyrics_miniplayer_title">نمایش متن ترانه در پخش‌کنندهٔ کوچک‌شده</string>
   <string name="morphe_music_lyrics_miniplayer_summary">خط فعلی را در پخش‌کننده کوچک نشان می‌دهد، با حرکت ترانه به زیرنویس</string>
+  <string name="morphe_music_lyrics_player_live_title">نمایش متن ترانه زنده در زیر عنوان آهنگ</string>
+  <string name="morphe_music_lyrics_player_live_summary">یک پیش‌نمایش کارائوکه تک‌خطی همگام‌سازی شده را در زیر عنوان آهنگ و هنرمند نمایش می‌دهد. فقط ترجمه فعال، فقط رومانیزه یا حالت دوگانه را دنبال می‌کند</string>
+  <string name="morphe_music_lyrics_player_live_fetching">در حال دریافت متن ترانه</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">آهنگ در حال شروع است</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">شروع موسیقی</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">مقدمه</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">به‌زودی شروع می‌شود</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">بی‌کلام</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">وقفه بی‌کلام</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">وقفه موسیقی</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">میان‌پرده</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">پایان متن آهنگ</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">پایان متن ترانه</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">بخش انتهایی بی‌کلام</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">بخش انتهایی</string>
   <string name="morphe_music_lyrics_mini_track_format_title">قالب عنوان آهنگ/هنرمند</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">قالب قطعه‌ای که همراه با متن ترانه در پخش‌کننده کوچک‌شده و MediaSession نمایش داده می‌شود. {t} عنوان، {a} هنرمند و {v} نسخه است، مانند Acoustic، در صورتی که منبع متن ترانه آن را ارائه دهد. متن بین دو دو-نقطه تنها زمانی نمایش داده می‌شود که هر متغیر داخل آن دارای مقدار باشد؛ برای دو-نقطه معمولی از \\: استفاده کنید. هر خط به نوبت نمایش داده می‌شود و با تغییر متن ترانه، به خط بعدی می‌رود</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">قالب خط متن ترانه</string>

@@ -119,9 +119,9 @@ O'zgarishlar quyidagilarni o'z ichiga oladi:
 • Shorts javonlarida yuklash vaqti ko'rinishi mumkin
 • Avtomobil maketi bilan ishlamaydi"</string>
   <string name="morphe_hide_video_thumbnail_title">Video muqovasini yashirish</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Video yorliqlarini yashirish</string>
-  <string name="morphe_hide_video_labels_summary">\'Avtomatik dublyaj qilingan\' / \'Dublyaj qilingan\', \'Komissiya oladi\', \'Hype\', \'Boshqalar shuni tomosha qilishdi\', \'mahsulot(lar)\' va \'Sizga yoqishi mumkin\' kabi yorliqlarni yashiradi</string>
+  <string name="morphe_hide_video_labels_summary">\'Avtomatik dublyaj qilingan\' / \'Dublyaj qilingan\', \'Komissiya topadi\', \'Hype\', \'Yangi\', \'Boshqalar shuningdek tomosha qilishdi\', \'mahsulot(lar)\' va \'Sizga yoqishi mumkin\' kabi yorliqlarni yashiradi</string>
   <string name="morphe_hide_view_count_title">Ko\'rish sonini yashirish</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Cheklovlar:
@@ -1417,6 +1417,9 @@ Avtomobil maketi
   <string name="morphe_change_start_page_entry_your_clips">O\'z kliplaringiz</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Ishga tushirishda avtomatik ravishda qayta boshlashni o\'chirish</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Inkognito rejimida skrollashni yoqish</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Inkognito rejimida bo\"lishingiz davomida ko\"rish tarixingizdan foydalanmasdan tavsiya etilgan Shorts videolarini ko\"rsatadi</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Qisqa videolarni ochish</string>
   <string name="morphe_shorts_player_type_shorts">Qisqa pleyer</string>

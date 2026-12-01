@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • ショート欄では、引き続き公開からの経過時間 / 予定時間が表示される場合がある
 • Automotive レイアウトでは動作しない"</string>
   <string name="morphe_hide_video_thumbnail_title">動画のサムネイルを非表示</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">動画ラベルを非表示</string>
-  <string name="morphe_hide_video_labels_summary">次のようなラベルを非表示にします: \'自動吹き替え\' / \'吹き替え\', \'コミッションを獲得\', \'話題\', \'ほかの人が見た動画\', \'商品(s)\', \'おすすめの動画\'</string>
+  <string name="morphe_hide_video_labels_summary">\"自動吹き替え済み\" / \"吹き替え済み\"、\"手数料を獲得\"、\"ハイプ済み\"、\"新着\"、\"こちらも視聴\"、\"商品(s)\"、\"おすすめ\"などのラベルを非表示にします</string>
   <string name="morphe_hide_view_count_title">視聴回数を非表示</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"制限事項:
@@ -1420,6 +1420,9 @@ Automotive レイアウト
   <string name="morphe_change_start_page_entry_your_clips">クリップ</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">起動時のショートの再開を無効化</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">シークレット モードでのスクロールを有効にする</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">視聴履歴を使用せずに、シークレット モードでおすすめのショートを表示します</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">ショート動画を開くプレーヤー</string>
   <string name="morphe_shorts_player_type_shorts">ショート プレーヤー</string>

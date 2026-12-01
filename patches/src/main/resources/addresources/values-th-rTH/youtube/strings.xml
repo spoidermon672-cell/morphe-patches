@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • แถบ Shorts อาจยังคงแสดงเวลาอัปโหลด
 • ไม่ทำงานกับรูปแบบการแสดงผลสำหรับรถยนต์"</string>
   <string name="morphe_hide_video_thumbnail_title">ซ่อนภาพขนาดย่อของวิดีโอ</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">ซ่อนป้ายวิดีโอ</string>
-  <string name="morphe_hide_video_labels_summary">ซ่อนป้ายกำกับเช่น \'มีเสียงพากย์อัตโนมัติ\' / \'มีเสียงพากย์\', \'ได้รับค่าคอมมิชชัน\', \'มาแรง\', \'ผู้คนยังรับชม\', \'สินค้า\' และ \'คุณอาจจะชอบ\'</string>
+  <string name="morphe_hide_video_labels_summary">ซ่อนป้ายกำกับเช่น \'มีเสียงพากย์อัตโนมัติ\' / \'มีเสียงพากย์\', \'ได้รับค่าคอมมิชชัน\', \'มาแรง\', \'ใหม่\', \'ผู้คนยังรับชม\', \'สินค้า(s)\' และ \'คุณอาจจะชอบ\'</string>
   <string name="morphe_hide_view_count_title">ซ่อนจำนวนการดู</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"ข้อจำกัด:
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">คลิปของคุณ</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">ปิดใช้งานการกลับมาเล่นต่อเมื่อเริ่มระบบ</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">เปิดใช้งานการเลื่อนในโหมดไม่ระบุตัวตน</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">แสดง Shorts ที่แนะนำขณะใช้โหมดไม่ระบุตัวตน โดยไม่ใช้ประวัติการรับชมของคุณ</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">เปิด Shorts ด้วย</string>
   <string name="morphe_shorts_player_type_shorts">เครื่องเล่น Shorts</string>

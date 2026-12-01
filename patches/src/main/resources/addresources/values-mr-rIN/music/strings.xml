@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">ऑडिओ/व्हिडिओ स्विच सक्षम करा</string>
   <string name="morphe_music_enable_audio_video_switch_summary">ऑडिओ ट्रॅक आवृत्ती आणि अधिकृत म्युझिक व्हिडिओ स्विच करण्याचा प्रयत्न करा</string>
+  <string name="morphe_music_audio_video_switch_no_video">या गाण्यासाठी कोणतेही संगीत व्हिडिओ सापडले नाहीत</string>
+  <string name="morphe_music_audio_video_switch_no_audio">या संगीत व्हिडिओसाठी कोणतेही गाणे सापडले नाही</string>
   <string name="morphe_music_auto_song_version_title">नेहमी गाण्याची आवृत्ती प्ले करा</string>
   <string name="morphe_music_auto_song_version_summary">क्यूमधील अधिकृत म्युझिक व्हिडिओ बदलून त्याऐवजी जुळणारे गाणे ठेवते. यासाठी ॲपमधील \'म्युझिक व्हिडिओ प्ले करू नका\' हे सेटिंग चालू असणे आवश्यक आहे. ज्या ट्रॅक्सचे अचूक मॅच मिळत नाहीत ते तसे ठेवले जातात</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Rime Wordlist ने कोणत्या याद्या वाचाव्
   <string name="morphe_music_lyrics_mediasession_summary">लॉक स्क्रीन, Android Auto आणि ब्लूटूथवर सध्याची ओळ दर्शवते</string>
   <string name="morphe_music_lyrics_miniplayer_title">मिनीप्लेअर लिरिक्स दाखवा</string>
   <string name="morphe_music_lyrics_miniplayer_summary">मिनीप्लेयरमध्ये सध्याची ओळ दर्शवते, ज्यामध्ये ट्रॅक उपशीर्षकावर हलवला जातो</string>
+  <string name="morphe_music_lyrics_player_live_title">ट्रॅक शीर्षकाच्या खाली थेट लिरिक्स दाखवा</string>
+  <string name="morphe_music_lyrics_player_live_summary">गाण्याचे शीर्षक आणि कलाकाराच्या खाली सिंक केलेले सिंगल-लाइन कॅराओके प्रिव्ह्यू दाखवते. केवळ सक्रिय भाषांतर, केवळ रोमनकरण किंवा ड्युअल मोडचे अनुसरण करते</string>
+  <string name="morphe_music_lyrics_player_live_fetching">लिरिक्स मिळवत आहे</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">गाणे सुरू होत आहे</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">संगीत सुरू होत आहे</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">प्रास्ताविक</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">लवकरच सुरू होईल</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">वाद्यसंगीत</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">वाद्यसंगीत विराम</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">संगीत विराम</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">मध्यंतर</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">गीत संपले</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">गीताचा शेवट</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">इन्स्ट्रुमेंटल आउट्रो</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">आउट्रो</string>
   <string name="morphe_music_lyrics_mini_track_format_title">गाण्याचे शीर्षक/कलाकार स्वरूप</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Miniplayer आणि MediaSession मध्ये लिरिक्ससह दाखवल्या जाणाऱ्या ट्रॅकचे स्वरूप. {t} हे शीर्षक आहे, {a} हा कलाकार आहे आणि {v} ही आवृत्ती आहे, जसे की Acoustic, जेव्हा लिरिक्स स्रोत एखादी आवृत्ती प्रदान करतो. दोन कोलन्समधील मजकूर तेव्हाच दाखवला जातो जेव्हा त्यातील प्रत्येक व्हेरिएबलला मूल्य असते; साध्या कोलनसाठी \\: लिहा. प्रत्येक ओळ वेळोवेळी दाखवली जाते, जेव्हा लिरिक्स बदलतात तेव्हा पुढील ओळीवर जा</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">लिरिक्स ओळ स्वरूप</string>

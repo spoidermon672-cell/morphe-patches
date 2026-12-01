@@ -119,9 +119,9 @@ Các thay đổi bao gồm:
 • Kệ Shorts có thể vẫn hiển thị thời gian tải lên
 • Không hoạt động với bố cục màn hình ô tô"</string>
   <string name="morphe_hide_video_thumbnail_title">Ẩn hình thu nhỏ video</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Ẩn nhãn video</string>
-  <string name="morphe_hide_video_labels_summary">Ẩn các nhãn như \'Tự động lồng tiếng\' / \'Lồng tiếng\', \'Kiếm hoa hồng\', \'Thịnh hành\', \'Mọi người cũng xem\', \'sản phẩm(s)\' và \'Có thể bạn cũng sẽ thích\'</string>
+  <string name="morphe_hide_video_labels_summary">Ẩn các nhãn như \'Đã lồng tiếng tự động\' / \'Đã lồng tiếng\', \'Kiếm hoa hồng\', \'Được quảng bá\', \'Mới\', \'Mọi người cũng xem\', \'sản phẩm(s)\' và \'Có thể bạn cũng thích\'</string>
   <string name="morphe_hide_view_count_title">Ẩn số lượt xem</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Hạn chế:
@@ -1419,6 +1419,9 @@ Giao diện ô tô
   <string name="morphe_change_start_page_entry_your_clips">Clip của bạn</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Tắt tiếp tục xem khi mở ứng dụng</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Bật cuộn trong chế độ ẩn danh</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Hiển thị các Shorts được đề xuất khi ẩn danh mà không sử dụng nhật ký xem của bạn</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Mở Shorts bằng</string>
   <string name="morphe_shorts_player_type_shorts">Trình phát Shorts</string>

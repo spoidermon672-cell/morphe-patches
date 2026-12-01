@@ -119,9 +119,9 @@ Els canvis inclouen:
 • És possible que els prestatges de Shorts encara mostrin l'hora de pujada
 • No funciona amb la disposició d'automòbil"</string>
   <string name="morphe_hide_video_thumbnail_title">Ocultar la miniatura del vídeo</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Ocultar etiquetes de vídeo</string>
-  <string name="morphe_hide_video_labels_summary">Oculta etiquetes com \'Doblat automàticament\' / \'Doblat\', \'Guanya comissions\', \'Tendència\', \'La gent també ha vist\', \'producte(s)\' i \'Potser també us agradi\'</string>
+  <string name="morphe_hide_video_labels_summary">Amaga etiquetes com \'Doblat automàticament\' / \'Doblat\', \'Guanya comissió\', \'Promocionat\', \'Nou\', \'La gent també ha vist\', \'producte(s)\' i \'Potser també t\'agradaria\'</string>
   <string name="morphe_hide_view_count_title">Amagar el recompte de visites</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Limitacions:
@@ -1419,6 +1419,9 @@ Disseny d'automoció
   <string name="morphe_change_start_page_entry_your_clips">Els teus clips</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Desactiva la represa en l\'inici</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Habilitar el desplaçament en incògnit</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Mostra Shorts recomanats mentre estàs en incògnit, sense utilitzar el teu historial de reproducció</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Obre els Shorts amb</string>
   <string name="morphe_shorts_player_type_shorts">Reproductor de Shorts</string>

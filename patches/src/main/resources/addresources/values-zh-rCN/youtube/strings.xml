@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Shorts 专区可能仍会显示上传时间
 • 不适用于车载布局"</string>
   <string name="morphe_hide_video_thumbnail_title">隐藏视频缩略图</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">隐藏视频标签</string>
-  <string name="morphe_hide_video_labels_summary">隐藏“自动配音”/“配音”、“赚取佣金”、“热门”、“大家还看了”、“商品”和“你可能还喜欢”等标签</string>
+  <string name="morphe_hide_video_labels_summary">隐藏“自动配音”/“配音”、“赚取佣金”、“热门”、“新”、“大家还看了”、“商品(s)”和“你可能还喜欢”等标签</string>
   <string name="morphe_hide_view_count_title">隐藏观看次数</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"限制：
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">你的剪辑</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">禁用在启动时恢复</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">启用无痕模式下的滚动</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">在无痕模式下显示推荐的 Shorts，且不使用您的观看记录</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">使用 Shorts 播放器打开</string>
   <string name="morphe_shorts_player_type_shorts">Shorts 播放器</string>

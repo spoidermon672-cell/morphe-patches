@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">音声/動画切り替えを有効にする</string>
   <string name="morphe_music_enable_audio_video_switch_summary">音声トラックのバージョンと公式ミュージックビデオの切り替えを試みます</string>
+  <string name="morphe_music_audio_video_switch_no_video">この曲のミュージックビデオは見つかりませんでした</string>
+  <string name="morphe_music_audio_video_switch_no_audio">このミュージックビデオの曲は見つかりませんでした</string>
   <string name="morphe_music_auto_song_version_title">常に曲バージョンを再生する</string>
   <string name="morphe_music_auto_song_version_summary">キュー内の公式ミュージックビデオを、一致する楽曲に置き換えます。アプリ設定の「ミュージックビデオを再生しない」がオンである必要があります。完全な一致がないトラックは変更されません</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">ロック画面、Android Auto、およびBluetoothに現在の行を表示します</string>
   <string name="morphe_music_lyrics_miniplayer_title">ミニプレイヤーの歌詞を表示</string>
   <string name="morphe_music_lyrics_miniplayer_summary">ミニプレイヤーで現在行を表示し、トラックをサブタイトルに移動</string>
+  <string name="morphe_music_lyrics_player_live_title">トラックタイトルの下にライブ歌詞を表示</string>
+  <string name="morphe_music_lyrics_player_live_summary">曲名とアーティスト名の下に、同期された1行のカラオケプレビューを表示します。有効な翻訳のみ、ローマ字のみ、またはデュアルモードに従います</string>
+  <string name="morphe_music_lyrics_player_live_fetching">歌詞を取得中</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">曲が始まります</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">音楽を開始しています</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">イントロ</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">まもなく開始します</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">インストゥルメンタル</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">間奏中の歌詞表示</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">音楽ブレイク</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">間奏</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">歌詞が終了しました</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">歌詞の終わり</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">インストゥルメンタル・アウトロ</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">アウトロ</string>
   <string name="morphe_music_lyrics_mini_track_format_title">曲 / アーティスト行のフォーマット</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">ミニプレーヤー / メディア コントロールの歌詞行の隣に、曲情報を一行ずつ表示する機能で使用するフォーマット。{t} は曲名、{a} はアーティスト名、{v} はアコースティックなどのバージョンを表す変数です。バージョンは提供されない場合があり、その場合は \{v\} に値が入りません。2 つのコロンで囲まれたテキストは、その中に含まれるすべての変数に値が入っている場合にのみ表示されます。通常のコロンを表示するには、\\: のように記述してください。複数行のフォーマットを指定した場合または文字数制限により複数行に分割された場合、歌詞行の歌詞が更新されるたびに行を切り替えて巡回しながら、各行を一行ずつ順番に表示します</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">歌詞行のフォーマット</string>

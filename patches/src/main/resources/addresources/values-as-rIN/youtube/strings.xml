@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Shorts শ্বেল্ফবোৰত possibly আপলোডৰ সময় দেখুৱাব পাৰে
 • অটোমেটিভ লেআউটৰ সৈতে কাম নকৰে"</string>
   <string name="morphe_hide_video_thumbnail_title">ভিডিঅ’ থাম্বনেইল লুকুৱাওক</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">ভিডিঅ’ লেবেলসমূহ লুকুৱাওক</string>
-  <string name="morphe_hide_video_labels_summary">\'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'People also watched\', \'product(s)\' আৰু \'You might also like\' ৰ দৰে লেবেলসমূহ লুকুৱায়</string>
+  <string name="morphe_hide_video_labels_summary">\'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'New\', \'People also watched\', \'product(s)\' আৰু \'You might also like\' ৰ দৰে লেবেলসমূহ লুকুৱাই ৰাখে</string>
   <string name="morphe_hide_view_count_title">ভিউ কাউন্ট লুকুৱাওক</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"সীমাবদ্ধতা:
@@ -1419,6 +1419,9 @@ Settings → Playback (বা Autoplay) → Autoplay next video"</string>
   <string name="morphe_change_start_page_entry_your_clips">আপোনাৰ ক্লিপসমূহ</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">ষ্টাৰ্টআপত ৰিজিউম কৰাটো নিষ্ক্ৰীয় কৰক</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Incognito মোডত স্ক্ৰলিং সক্ৰিয় কৰক</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">আপোনাৰ ৱাচ হিষ্টৰী ব্যৱহাৰ নকৰাকৈ, Incognito মোডত থাকোঁতে পৰামৰ্শ কৰা Shorts দেখুৱায়</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shorts খোলক ইয়াৰ সৈতে</string>
   <string name="morphe_shorts_player_type_shorts">Shorts প্লেয়াৰ</string>

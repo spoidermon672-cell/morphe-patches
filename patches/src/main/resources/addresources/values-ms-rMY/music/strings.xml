@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Dayakan suis audio/video</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Cuba tukar Versi Trek Audio dan Video Muzik Rasmi</string>
+  <string name="morphe_music_audio_video_switch_no_video">Tiada video muzik ditemui untuk lagu ini</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Tiada lagu ditemui untuk video muzik ini</string>
   <string name="morphe_music_auto_song_version_title">Sentiasa mainkan versi lagu</string>
   <string name="morphe_music_auto_song_version_summary">Menggantikan video muzik rasmi dalam barisan dengan lagu yang sepadan. Memerlukan tetapan aplikasi \'Jangan mainkan video muzik\' diaktifkan. Trek tanpa padanan tepat tidak akan diubah</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Kuki yang diperlukan: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAP
   <string name="morphe_music_lyrics_mediasession_summary">Menunjukkan baris semasa pada skrin kunci, Android Auto dan Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Tunjukkan Lirik miniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Menunjukkan baris semasa dalam pemain mini, dengan trek dipindahkan ke sari kata</string>
+  <string name="morphe_music_lyrics_player_live_title">Tunjukkan lirik langsung di bawah tajuk trek</string>
+  <string name="morphe_music_lyrics_player_live_summary">Menunjukkan pratonton karaoke satu baris yang disegerakkan di bawah tajuk lagu dan artis. Mengikuti terjemahan aktif sahaja, romanisasi sahaja, atau mod dwi</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Mengambil lirik</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Lagu sedang bermula</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Muzik bermula</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Akan bermula tidak lama lagi</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Hentian instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Hentian muzik</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interlude</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Lirik berakhir</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Akhir lirik</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Outro instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format tajuk lagu/artis</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Format trek yang dipaparkan bersama lirik dalam miniplayer dan MediaSession. {t} ialah tajuk, {a} ialah artis dan {v} ialah versi, seperti Akustik, apabila sumber lirik menyediakannya. Teks antara dua titik bertindih hanya dipaparkan apabila setiap pemboleh ubah di dalamnya mempunyai nilai; tulis \\: untuk titik bertindih biasa. Setiap baris dipaparkan secara bergilir, bertukar apabila lirik berubah</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format baris lirik</string>

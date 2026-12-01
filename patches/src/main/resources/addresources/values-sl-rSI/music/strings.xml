@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Omogoči preklop med zvokom in videom</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Poskusi preklopiti med zvočno različico in uradnim glasbenim videom</string>
+  <string name="morphe_music_audio_video_switch_no_video">Za to pesem ni bilo najdeno glasbenega videa</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Za ta glasbeni video ni bilo najdene pesmi</string>
   <string name="morphe_music_auto_song_version_title">Vedno predvajaj različico pesmi</string>
   <string name="morphe_music_auto_song_version_summary">Uradne glasbene videoposname v vrstici predvajanja nadomesti z ujemajočo pesmjo. Za to mora biti v nastavitvah aplikacije vklopljena možnost »Ne predvajaj glasbenih videoposnam«. Skladbe brez natančnega ujemanja ostanejo spremenjene</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -764,6 +766,21 @@ Zahtevani piškotki: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPI
   <string name="morphe_music_lyrics_mediasession_summary">Prikaže trenutno vrstico na zaklenjenem zaslonu, v Android Auto in preko Bluetootha</string>
   <string name="morphe_music_lyrics_miniplayer_title">Prikažite besedilo v mini predvajalniku.</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Prikazuje trenutno vrstico v majhnem predvajalniku, pri čemer je skladba premaknjena v podnapis</string>
+  <string name="morphe_music_lyrics_player_live_title">Prikaži besedila v živo pod naslovom skladbe</string>
+  <string name="morphe_music_lyrics_player_live_summary">Prikaže sinhroniziran enovzdajni karaoke predogled pod naslovom pesmi in izvajalcem. Sledi samo aktivnemu prevodu, samo romanizaciji ali dvojnemu načinu</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Prisikavanje besedila</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Pesem se začne</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Glasba se začne</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Uvod</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Kmalu se začne</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentalni</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentalni premor</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Glasbeni premor</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interludium</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Besedilo se je končalo</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Konec besedila</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentalni zaklonek</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Zaklonek</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format naslova pesmi/umetnika</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Format skladbe, ki se prikazuje z besedilom v mini predvajalniku in MediaSession. {t} je naslov, {a} je umetnik in {v} je različica, kot je npr. akustična, če jo vir besedila zagotavlja. Besedilo med dvema dvopisnicama se prikaže le, če ima vsaka spremenljivka znotraj nje vrednost; za običajno dvopisnico zapišite \\:. Vsaka vrstica se prikaže zaporedno in se spremeni, ko se spremeni besedilo pesmi</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format vrstice besedila</string>

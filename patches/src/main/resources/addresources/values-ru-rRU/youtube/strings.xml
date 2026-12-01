@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Секции Shorts все еще могут показывать время загрузки
 • Не работает с автомобильным интерфейсом"</string>
   <string name="morphe_hide_video_thumbnail_title">Скрыть миниатюру видео</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Скрыть метки видео</string>
-  <string name="morphe_hide_video_labels_summary">Скрывает метки типа \'Авто дублирование\' / \'Дублированный\', \'Получает комиссионные\', \'Нашумевший\', \'Люди также смотрели\', \'товар(ы)\' и \'Вам также может понравиться\'</string>
+  <string name="morphe_hide_video_labels_summary">Скрывает метки типа \"Автодублирование\" / \"Дублированный\", \"Получает комиссионные\", \"Нашумевший\", \"Новинка\", \"Люди также смотрели\", \"товар(ы)\" и \"Вам также может понравиться\"</string>
   <string name="morphe_hide_view_count_title">Скрыть количество просмотров</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Ограничения:
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">Ваши клипы</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Отключить продолжение при запуске</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Включить прокрутку в режиме инкогнито</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Показывать рекомендованные Shorts в режиме инкогнито, не используя историю просмотров</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Плеер для открытия Shorts</string>
   <string name="morphe_shorts_player_type_shorts">Плеер Shorts</string>

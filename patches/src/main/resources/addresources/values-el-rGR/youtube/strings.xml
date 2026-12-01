@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Οι ενότητες Shorts ενδέχεται να εξακολουθούν να εμφανίζουν τον χρόνο μεταφόρτωσης
 • Δεν λειτουργεί με τη διάταξη αυτοκινήτου"</string>
   <string name="morphe_hide_video_thumbnail_title">Απόκρυψη μικρογραφίας βίντεο</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Απόκρυψη ετικετών βίντεο</string>
-  <string name="morphe_hide_video_labels_summary">Κρύβει ετικέτες όπως «Αυτόματη μεταγλώττιση» / «Μεταγλωττισμένο», «Κερδίζει προμήθεια», «Πολυσυζητημένο», «Παρακολούθησαν επίσης», «προϊόν(τα)» και «Μπορεί να σας αρέσουν επίσης»</string>
+  <string name="morphe_hide_video_labels_summary">Κρύβει ετικέτες όπως \"Αυτόματη μεταγλώττιση\" / \"Μεταγλωττισμένο\", \"Κερδίζει προμήθεια\", \"Hyped\", \"Νέο\", \"Άλλοι χρήστες είδαν επίσης\", \"προϊόν(τα)\" και \"Ενδέχεται να σας αρέσει επίσης\"</string>
   <string name="morphe_hide_view_count_title">Απόκρυψη αριθμού προβολών</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Περιορισμοί:
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">Τα κλιπ σας</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Απενεργοποίηση της συνέχισης της αναπαραγωγής κατά την εκκίνηση</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Ενεργοποίηση κύλισης σε ανώνυμη περιήγηση</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Εμφανίζει προτεινόμενα Shorts κατά την ανώνυμη περιήγηση, χωρίς να χρησιμοποιεί το ιστορικό προβολών σας</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Άνοιγμα Shorts με</string>
   <string name="morphe_shorts_player_type_shorts">Οθόνη αναπαραγωγής Shorts</string>

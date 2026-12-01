@@ -119,9 +119,9 @@ Izmaiņas ietver:
 • Shorts plauktos joprojām var būt redzams augšupielādes laiks
 • Nedarbojas ar automobiļu izkārtojumu"</string>
   <string name="morphe_hide_video_thumbnail_title">Slēpt video miniaturu</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Slēpt video etiķetes</string>
-  <string name="morphe_hide_video_labels_summary">Slēpj tādas etiķetes kā „Autodublēts“ / „Dublēts“, „Saņem komisiju“, „Hype“, „Citi arī skatīja“, „produkts(-i)“ un „Jums var patikt arī“</string>
+  <string name="morphe_hide_video_labels_summary">Slēpj tādas etiķetes kā \'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'New\', \'People also watched\', \'product(s)\' un \'You might also like\'</string>
   <string name="morphe_hide_view_count_title">Slēpt skatījumu skaitu</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Ierobežojumi:
@@ -1419,6 +1419,9 @@ Automašīnas izkārtojums
   <string name="morphe_change_start_page_entry_your_clips">Jūsu klipi</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Aizliegt turpināšanu pēc palaišanas</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Iespēgt skrollēšanu incognito režīm laika posmā</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Rāda ieteiktos Shorts incognito režīm, neizmantojot jūsu skatīšanas vēsturi</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Atskaņot īsos video ar</string>
   <string name="morphe_shorts_player_type_shorts">Īso video atskaņotājs</string>

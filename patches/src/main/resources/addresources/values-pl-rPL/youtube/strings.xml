@@ -119,9 +119,9 @@ Zmiany obejmują:
 • Sekcje Shorts mogą nadal pokazywać datę publikacji
 • Nie działa z interfejsem samochodowym"</string>
   <string name="morphe_hide_video_thumbnail_title">Ukryj miniaturkę filmu</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Ukryj etykiety filmów</string>
-  <string name="morphe_hide_video_labels_summary">Ukrywa etykiety takie jak \"Z dubbingiem automatycznym\", \"Otrzyma prowizję\", \"Podbity\", \"Ludzie też oglądali\", \"produkt(y)\" oraz \"Może Ci się spodobać\"</string>
+  <string name="morphe_hide_video_labels_summary">Ukrywa etykiety takie jak \"Z dubbingiem automatycznym\" / \"Z dubbingiem\", \"Otrzyma prowizję\", \"Podbity\", \"Nowy\", \"Ludzie też oglądali\", \"produkt(y)\" oraz \"Może Ci się spodobać\"</string>
   <string name="morphe_hide_view_count_title">Ukryj liczbę wyświetleń</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Ograniczenia:
@@ -1230,7 +1230,7 @@ Aby przejść do ustawień, włącz przycisk w menu: Ogólne → Pasek narzędzi
   <string name="morphe_shorts_player_screen_title">Odtwarzacz Shorts</string>
   <string name="morphe_shorts_player_screen_summary">Zdecyduj, które elementy będą wyświetlane w odtwarzaczu Shorts</string>
   <string name="morphe_disable_shorts_double_tap_to_like_title">Wyłącz polubienie podwójnym dotknięciem</string>
-  <string name="morphe_disable_shorts_horizontal_swiping_title">Wyłącz poziome przesuwanie</string>
+  <string name="morphe_disable_shorts_horizontal_swiping_title">Wyłącz przesuwanie w poziomie</string>
   <string name="morphe_hide_shorts_ai_button_title">Ukryj przycisk AI</string>
   <string name="morphe_hide_shorts_auto_dubbed_label_title">Ukryj etykietę \"Z dubbingiem automatycznym\"</string>
   <string name="morphe_hide_shorts_effect_button_title">Ukryj przycisk Efekt</string>
@@ -1418,6 +1418,9 @@ Układ samochodowy
   <string name="morphe_change_start_page_entry_your_clips">Klipy</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Wyłącz wznawianie przy starcie aplikacji</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Włącz przewijanie w trybie incognito</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Wyświetla polecane Shorts w trybie incognito bez korzystania z historii oglądania</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Otwieraj filmy Short w</string>
   <string name="morphe_shorts_player_type_shorts">Odtwarzaczu Shorts</string>
@@ -2074,7 +2077,7 @@ Odtwarzanie filmu z użyciem AV1 może powodować zacinanie się lub gubienie kl
   <string name="morphe_ghost_play_external_links_open_ghost_hint">Nie wpływa na historię oglądania ani rekomendacje</string>
   <string name="morphe_ghost_play_external_links_open_normally_hint">Zapisywane w historii oglądania jak zwykle</string>
   <string name="morphe_ghost_play_external_links_remember">Zapamiętaj mój wybór</string>
-  <string name="morphe_ghost_play_external_links_remembered_toast">Zapisano. Możesz to zmienić w ustawieniach trybu Ghost</string>
+  <string name="morphe_ghost_play_external_links_remembered_toast">Zapisano. Możesz to zmienić w ustawieniach trybu ducha</string>
   <string name="morphe_ghost_play_external_links_no_details">Nie udało się wczytać szczegółów filmu</string>
   <string name="morphe_ghost_play_manage_channels_title">Automatyczny tryb ducha dla kanałów</string>
   <string name="morphe_ghost_play_manage_channels_summary">Wyszukuj, dodawaj, przeglądaj i zarządzaj kanałami, które zawsze odtwarzają się w trybie ducha</string>

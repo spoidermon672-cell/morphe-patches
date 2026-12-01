@@ -119,9 +119,9 @@ Izinguquko zihlanganisa:
 • Amashelufu e-Shorts angase akhombise izikhathi zokukhulethela
 • Akusebenzi nohlelo lwe-automotive"</string>
   <string name="morphe_hide_video_thumbnail_title">Fihla isithombe semvidiyo</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Fihla amalabeli amavidiyo</string>
-  <string name="morphe_hide_video_labels_summary">Ifihla amalabeli afana nalawa athi \'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'People also watched\', \'product(s)\' kanye no \'You might also like\'</string>
+  <string name="morphe_hide_video_labels_summary">Ifihla amalabeli afana nalawa athi \'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'New\', \'People also watched\', \'product(s)\' kanye no \'You might also like\'</string>
   <string name="morphe_hide_view_count_title">Fihla isibalo sokubuka</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Imikhawulo:
@@ -1419,6 +1419,9 @@ Indlela yokuhlela yezimoto
   <string name="morphe_change_start_page_entry_your_clips">Ama-clips akho</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Vala ukuqhubeka lapho kuqalisa</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Vumela uku-scroll ku-incognito</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Ikhombisa ama-Shorts anelulekile ngenkathi useku-incognito, ngaphandle kokusebenzisa umlando wakho wokubuka</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Vula i-Shorts nge-</string>
   <string name="morphe_shorts_player_type_shorts">Umdlali we-Shorts</string>

@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Ses/görüntü geçişini etkinleştir</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Ses Parçası Sürümü ile Resmi Müzik Videosu arasında geçiş yapmayı deneyin.</string>
+  <string name="morphe_music_audio_video_switch_no_video">Bu şarkı için müzik videosu bulunamadı</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Bu müzik videosu için şarkı bulunamadı</string>
   <string name="morphe_music_auto_song_version_title">Her zaman şarkı versiyonunu oynat</string>
   <string name="morphe_music_auto_song_version_summary">Kuyruktaki resmi müzik videolarını eşleşen şarkıyla değiştirir. Uygulama ayarlarındaki \'Müzik videolarını oynatma\' seçeneğinin açık olması gerekir. Tam eşleşmesi olmayan parçalar değiştirilmez</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Gerekli çerezler: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPISI
   <string name="morphe_music_lyrics_mediasession_summary">Mevcut satırı kilit ekranında, Android Auto\'da ve Bluetooth\'ta gösterir</string>
   <string name="morphe_music_lyrics_miniplayer_title">Mini oynatıcıda şarkı sözlerini göster</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Mevcut satırı mini oynatıcıda gösterir, parça ismi ise alt başlığa taşınır</string>
+  <string name="morphe_music_lyrics_player_live_title">Canlı şarkı sözlerini parça başlığının altında göster</string>
+  <string name="morphe_music_lyrics_player_live_summary">Şarkı başlığı ve sanatçının altında senkronize, tek satırlık bir karaoke önizlemesi gösterir. Yalnızca aktif çeviriyi, yalnızca romanizasyonu veya çift modu takip eder</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Şarkı sözleri getiriliyor</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Şarkı başlıyor</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Müzik başlıyor</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Giriş</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Yakında başlıyor</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Enstrümantal</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Enstrümantal ara</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Müzik arası</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Ara bölüm</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Sözler bitti</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Sözlerin sonu</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Enstrümantal kapanış</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Kapanış</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Şarkı başlığı/sanatçı formatı</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Mini oynatıcı ve MediaSession\'da şarkı sözleriyle birlikte gösterilen parçanın formatı. {t} başlığı, {a} sanatçıyı ve {v} (şarkı sözü kaynağı sağladığında Akustik gibi) versiyonu temsil eder. Nokta üst üste arasındaki metin, yalnızca içindeki tüm değişkenlerin bir değeri olduğunda gösterilir; düz iki nokta üst üste için \\: yazın. Her satır, şarkı sözleri değiştikçe sırayla gösterilir</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Şarkı sözü satırı formatı</string>

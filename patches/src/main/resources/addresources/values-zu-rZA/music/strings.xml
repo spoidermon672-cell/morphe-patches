@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Vula ukushintsha kwe-audio/video</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Zama ukushintsha phakathi kwe-Audio Track Version ne-Official Music Video</string>
+  <string name="morphe_music_audio_video_switch_no_video">Akukho video yomculo etholakala yale ngoma</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Akukho ngoma etholakala yale video yomculo</string>
   <string name="morphe_music_auto_song_version_title">Dlala ngaso sonke isikhathi uhlobo lweingoma</string>
   <string name="morphe_music_auto_song_version_summary">Thatha izividiyo zomculo ezisemthethweni ohlelweni uzisele uhlobo lweingoma oluhambelanayo. Kudinga ukuthi isetingu sohlelo esithi \'Ungadlali izividiyo zomculo\' sikhanye. I-tracks engenayo imilinganisho ecashile ayishintshwa</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ I-cookies ezidingekayo: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1P
   <string name="morphe_music_lyrics_mediasession_summary">Ikhombisa umugqa wamanje esikrinini sokukhiya, ku-Android Auto nakwi-Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Khombisa amazwi eMiniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Ikhombisa umugqa wamanje ku-miniplayer, kanti iculo liyiswa esikhonkweni sezincazelo</string>
+  <string name="morphe_music_lyrics_player_live_title">Khombisa amagama engoma aphilayo ngaphansi kwesihloko somculo</string>
+  <string name="morphe_music_lyrics_player_live_summary">Ikhombisa isibonelo se-karaoke sinye somugqa esivumelaniswe ngaphansi kwesihloko sengoma nomculi. Landela ukuhunyushwa okusebenzayo kuphela, i-romanization kuphela, noma imodi enkulu</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Kutholwa amagama engoma</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Ingoma iqala</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Umculo uqala manje</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Isingeniso</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Kuza kuqala maduze</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Ikhefu lezinsimbi</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Ikhefu lezinsimbi</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Ikhefu lomculo</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Isikhalo phakathi</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Amazwi aphelile</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Isiphelo samazwi</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Isiphetho sezinsimbi</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Isiphetho</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Ifomethi yesihloko sengoma/u-artist</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Ifomethi yomkhondo ebonakala namagama engoma ku-Miniplayer kanye ne-MediaSession. {t} isihloko, {a} umculi futhi {v} inguinguqulo, njengokuthi Acoustic, lapho umthombo wamagama engoma unikeza eyodwa. Umbhalo phakathi kwamakholoni amabili ubonakala kuphela lapho yonke imvamva ngaphakathi kuyo inenani; bhala \\: ukuze kube kholoni elijwayelekile. Umuzila ngamunye ubonakala ngokulandelana, usuka lapho noma nini lapho amagama engoma eshintsha</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Ifomethi yomugqa wamagama engoma</string>

@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Audio-/Video-Umschaltung aktivieren</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Es wird versucht, zwischen Audio-Track-Version und offiziellem Musikvideo umzuschalten</string>
+  <string name="morphe_music_audio_video_switch_no_video">Kein Musikvideo für diesen Song gefunden</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Kein Song für dieses Musikvideo gefunden</string>
   <string name="morphe_music_auto_song_version_title">Immer die Song-Version abspielen</string>
   <string name="morphe_music_auto_song_version_summary">Ersetzt offizielle Musikvideos in der Warteschlange durch den passenden Song. Erfordert, dass die App-Einstellung „Musikvideos nicht abspielen“ aktiviert ist. Tracks ohne exakte Übereinstimmung bleiben unverändert</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Erforderliche Cookies: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PA
   <string name="morphe_music_lyrics_mediasession_summary">Zeigt die aktuelle Zeile auf dem Sperrbildschirm, in Android Auto und über Bluetooth an</string>
   <string name="morphe_music_lyrics_miniplayer_title">Miniplayer-Songtexte anzeigen.</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Zeigt die aktuelle Zeile im Miniplayer an, wobei der Titel in den Untertitel verschoben wird</string>
+  <string name="morphe_music_lyrics_player_live_title">Live-Songtexte unter dem Titel anzeigen</string>
+  <string name="morphe_music_lyrics_player_live_summary">Zeigt eine synchronisierte einzeilige Karaoke-Vorschau unter dem Songtitel und dem Interpreten an. Folgt nur der aktiven Übersetzung, nur der Romanisierung oder dem Dual-Modus</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Songtexte werden abgerufen</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Song startet</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Musik beginnt</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Beginnt bald</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentalpause</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Musikpause</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Zwischenspiel</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Songtext beendet</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Ende des Songtexts</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentales Outro</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format für Songtitel/Künstler</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Format des Titels, der zusammen mit dem Songtext im Miniplayer und in der MediaSession angezeigt wird. {t} ist der Titel, {a} ist der Künstler und {v} ist die Version, z. B. Acoustic, sofern die Songtextquelle eine bereitstellt. Text zwischen zwei Doppelpunkten wird nur angezeigt, wenn jede darin enthaltene Variable einen Wert hat; schreibe \\: für einen einfachen Doppelpunkt. Jede Zeile wird nacheinander angezeigt und wechselt, sobald sich der Songtext ändert</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format der Songtextzeile</string>

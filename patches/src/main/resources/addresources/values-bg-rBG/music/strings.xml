@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Активиране на аудио/видео превключване</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Опит за превключване между версията на аудио записа и официалното музикално видео</string>
+  <string name="morphe_music_audio_video_switch_no_video">Не е намерено музикално видео за тази песен</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Не е намерена песен за това музикално видео</string>
   <string name="morphe_music_auto_song_version_title">Винаги възпроизвеждане на версията на песента</string>
   <string name="morphe_music_auto_song_version_summary">Заменя официалните музикални клипове в опашката с съответната песен. Изисква настройката на приложението \"Не възпроизвеждай музикални клипове\" да е включена. Песни без точно съответствие остават непроменени</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">Показва текущия ред на екрана за заключване, Android Auto и Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Показване на текстовете в миниплейъра.</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Показва текущия ред в мини плейъра, като парчето се премества в субтитрите</string>
+  <string name="morphe_music_lyrics_player_live_title">Показване на текстове на живо под заглавието на песента</string>
+  <string name="morphe_music_lyrics_player_live_summary">Показва синхронизирано едноредно караоке предглеждане под заглавието на песента и изпълнителя. Следва само активния превод, само романизацията или двата режима</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Извличане на текстове</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Песента започва</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Музиката започва</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Увод</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Започва скоро</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Инструментал</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Инструментална пауза</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Музикална пауза</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Интерлюдия</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Текстът приключи</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Край на текста</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Инструментален аутро</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Аутро</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Формат на заглавието/изпълнителя на песента</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Формат на песента, показана с текстовете в миниплейъра и MediaSession. {t} е заглавието, {a} е изпълнителят и {v} е версията, например Acoustic, когато източникът на текстовете предоставя такава. Текстът между две двоеточки се показва само когато всяка променлива в него има стойност; напишете \\: за обикновено двоеточие. Всеки ред се показва поредно, като се сменя при всяка промяна на текста</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Формат на реда с текст</string>

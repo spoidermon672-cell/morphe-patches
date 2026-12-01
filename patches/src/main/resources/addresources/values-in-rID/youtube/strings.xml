@@ -119,9 +119,9 @@ Perubahan mencakup:
 • Rak Shorts mungkin masih menampilkan waktu unggah
 • Tidak berfungsi dengan tata letak otomotif"</string>
   <string name="morphe_hide_video_thumbnail_title">Sembunyikan thumbnail video</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Sembunyikan label video</string>
-  <string name="morphe_hide_video_labels_summary">Menyembunyikan label seperti \'Disulih suara otomatis\' / \'Disulih suara\', \'Mendapat komisi\', \'Hyped\', \'Orang juga menonton\', \'produk(s)\', dan \'Anda mungkin juga suka\'</string>
+  <string name="morphe_hide_video_labels_summary">Menyembunyikan label seperti \'Disulih suara otomatis\' / \'Disulih suara\', \'Mendapat komisi\', \'Hyped\', \'Baru\', \'Orang juga menonton\', \'produk(s)\' dan \'Anda mungkin juga suka\'</string>
   <string name="morphe_hide_view_count_title">Sembunyikan jumlah penayangan</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Batasan:
@@ -1418,6 +1418,9 @@ Tata letak Otomotif
   <string name="morphe_change_start_page_entry_your_clips">Klip Anda</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Nonaktifkan melanjutkan saat memulai</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Aktifkan pengguliran dalam mode samaran</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Menampilkan rekomendasi Shorts saat mode samaran, tanpa menggunakan riwayat tontonan Anda</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Buka Shorts dengan</string>
   <string name="morphe_shorts_player_type_shorts">Pemutar Shorts</string>

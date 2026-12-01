@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • ຊັ້ນ Shorts ອາດຈະຍັງສະແດງເວລາອັບໂຫຼດ
 • ບໍ່ສາມາດໃຊ້ໄດ້ກັບຮູບແບບສຳລັບລົດຍົນ"</string>
   <string name="morphe_hide_video_thumbnail_title">ເຊື່ອງຮູບຕົວຢ່າງວິດີໂອ</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">ເຊື່ອງປ້າຍກຳກັບວິດີໂອ</string>
-  <string name="morphe_hide_video_labels_summary">ເຊື່ອງປ້າຍກຳກັບ ເຊັ່ນ \'ພາກສຽງອັດຕະໂນມັດ\' / \'ພາກສຽງ\', \'ໄດ້ຮັບຄ່ານາຍໜ້າ\', \'ຍອດນິຍົມ\', \'ຜູ້ຄົນຍັງໄດ້ເບິ່ງ\', \'ຜະລິດຕະພັນ(s)\' ແລະ \'ທ່ານອາດຈະມັກ\'</string>
+  <string name="morphe_hide_video_labels_summary">ເຊື່ອງປ້າຍກຳກັບເຊັ່ນ \'ພາກສຽງອັດຕະໂນມັດ\' / \'ພາກສຽງ\', \'ໄດ້ຮັບຄ່ານາຍໜ້າ\', \'ຖືກໂປຣໂມດ\', \'ໃໝ່\', \'ຜູ້ຄົນຍັງເບິ່ງ\', \'ຜະລິດຕະພັນ\' ແລະ \'ທ່ານອາດຈະມັກ\'</string>
   <string name="morphe_hide_view_count_title">ເຊື່ອງຈຳນວນການເບິ່ງ</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"ຂໍ້ຈຳກັດ:
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">ຄລິບຂອງທ່ານ</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">ປິດການດຳເນີນການຕໍ່ໃນຕອນເລີ່ມຕົ້ນ</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">ເປີດໃຊ້ການເລື່ອນໃນໂໝດບໍ່ລະບຸຕົວຕົນ</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">ສະແດງ Shorts ທີ່ແນະນຳໃນຂະນະທີ່ຢູ່ໃນໂໝດບໍ່ລະບຸຕົວຕົນ ໂດຍບໍ່ໃຊ້ປະຫວັດການເບິ່ງຂອງທ່ານ</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">ເປີດ Shorts ດ້ວຍ</string>
   <string name="morphe_shorts_player_type_shorts">ເຄື່ອງຫຼິ້ນ Shorts</string>

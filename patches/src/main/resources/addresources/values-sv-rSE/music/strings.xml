@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Aktivera ljud/videoväxling</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Försök att byta ljudspårsversion och officiell musikvideo</string>
+  <string name="morphe_music_audio_video_switch_no_video">Ingen musikvideo hittades för den här låten</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Ingen låt hittades för den här musikvideon</string>
   <string name="morphe_music_auto_song_version_title">Spara alltid låtversionen</string>
   <string name="morphe_music_auto_song_version_summary">Ersätter officiella musikvideor i kön med motsvarande låt. Kräver att appinställningen \'Spela inte musikvideor\' är aktiverad. Spår utan en exakt matchning förblir oförändrade</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -764,6 +766,21 @@ Obligatoriska cookies: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PA
   <string name="morphe_music_lyrics_mediasession_summary">Visar den aktuella raden på låsskärmen, Android Auto och Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Visa text i minispelaren</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Visar nuvarande rad i minispelaren, med spåret flyttat till undertexten</string>
+  <string name="morphe_music_lyrics_player_live_title">Visa texter i realtid under låttiteln</string>
+  <string name="morphe_music_lyrics_player_live_summary">Visar en synkad karaokeförhandsvisning på en rad under låttitel och artist. Följer endast aktiv översättning, endast romanisering eller dubbelt läge</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Hämtar texter</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Låten startar</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Musiken börjar</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Börjar snart</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentalt parti</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Musikpaus</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Mellanspel</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Texten slutade</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Slut på texten</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentalt outro</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format för låttitel/artist</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Formatet för spåret som visas med texten i minispelaren och MediaSession. {t} är titeln, {a} är artisten och {v} är versionen, till exempel akustisk, om textkällan tillhandahåller en. Text mellan två kolon visas endast när varje variabel i den har ett värde; skriv \\: för ett vanligt kolon. Varje rad visas i tur och ordning och växlar när texten ändras</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format för textrad</string>

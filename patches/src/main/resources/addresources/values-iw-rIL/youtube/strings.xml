@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • מדפי Shorts עדיין עשויים להציג זמני העלאה
 • אינו פועל עם פריסת רכב"</string>
   <string name="morphe_hide_video_thumbnail_title">הסתר תמונה ממוזערת של סרטון</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">הסתר תוויות וידאו</string>
-  <string name="morphe_hide_video_labels_summary">מסתיר תוויות כמו \'מדובב אוטומטית\' / \'מדובב\', \'מרוויח עמלה\', \'הייפ\', \'אנשים צפו גם\', \'מוצר(ים)\' ו\'אולי תאהב גם\'</string>
+  <string name="morphe_hide_video_labels_summary">מסתיר תוויות כגון \'מכובד אוטומטית\' / \'מכובד\', \'מרוויח עמלה\', \'הייפ\', \'חדש\', \'אנשים צפו גם ב-\', \'מוצר(ים)\' ו-\'אולי תאהב גם\'</string>
   <string name="morphe_hide_view_count_title">הסתר ספירת צפיות</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"מגבלות:
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">הקליפים שלך</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">השבת חידוש בעת הפעלה</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">אפשר גלילה במצב גלישה סמויה</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">מציג Shorts מומלצים בזמן גלישה סמויה, ללא שימוש בהיסטוריית הצפייה שלך</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">פתח Shorts עם</string>
   <string name="morphe_shorts_player_type_shorts">נגן Shorts</string>

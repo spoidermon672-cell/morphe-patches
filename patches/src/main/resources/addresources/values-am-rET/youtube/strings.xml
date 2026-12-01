@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • የ Shorts መደርደሪያዎች አሁንም የተጫነበትን ጊዜ ሊያሳዩ ይችላሉ
 • ከአውቶሞቲቭ አቀማመጥ ጋር አይሰራም"</string>
   <string name="morphe_hide_video_thumbnail_title">የቪዲዮ ምስልን ደብቅ</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">የቪዲዮ ምልክቶችን ደብቅ</string>
-  <string name="morphe_hide_video_labels_summary">እንደ \'በራስ-ሰር የተተረጎመ\' / \'የተተረጎመ\'፣ \'ኮሚሽን ያገኛል\'፣ \'የተጋነነ\'፣ \'ሰዎች እነዚህንም አይተዋል\'፣ \'ምርት(ዎች)\' እና \'ሊወዱዎት የሚችሉ\' ያሉ ምልክቶችን ይደብቃል</string>
+  <string name="morphe_hide_video_labels_summary">እንደ \'Auto-dubbed\' / \'Dubbed\'፣ \'Earns commission\'፣ \'Hyped\'፣ \'New\'፣ \'People also watched\'፣ \'product(s)\' እና \'You might also like\' ያሉ ሌብሎችን ይደብቃል</string>
   <string name="morphe_hide_view_count_title">የዕይታ ብዛትን ደብቅ</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"ገደቦች፦
@@ -1419,6 +1419,9 @@ OpenRouter.aiን ለመክፈት እዚህ ይጫኑ"</string>
   <string name="morphe_change_start_page_entry_your_clips">የእርስዎ ክሊፖች</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">ሲጀመር መቀጠልን አግድ</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">በማይታወቅ ሁኔታ ውስጥ ስክሮሊንግን ያብሩ</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">የተመለከቱትን ታሪክ ሳይጠቀሙ፣ በማይታወቅ ሁኔታ ውስጥ being ሲሆኑ የሚመከሩ Shorts ያሳያል</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shortsን በሚከተለው ይክፈቱ</string>
   <string name="morphe_shorts_player_type_shorts">የShorts ማጫወቻ</string>

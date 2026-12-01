@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Аудио/видео ауыстырып қосуды қосу</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Аудио жолағының нұсқасы мен ресми музыкалық бейнебаянды ауыстырып көріңіз</string>
+  <string name="morphe_music_audio_video_switch_no_video">Бұл ән үшін музыкалық бейнебаян табылмады</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Бұл музыкалық бейнебаян үшін ән табылмады</string>
   <string name="morphe_music_auto_song_version_title">Әрқашан ән нұсқасын ойнату</string>
   <string name="morphe_music_auto_song_version_summary">Кезектегі ресми музыкалық клиптерді сәйкес келетін әнмен алмастырады. Қосымшадағы \"Музыкалық клиптерді ойнатпау\" баптауы қосулы болуы керек. Дәл сәйкестігі жоқ тректер өзгеріссіз қалады</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Rime Wordlist оқуы тиіс тізімдерді белгілеңіз, со�
   <string name="morphe_music_lyrics_mediasession_summary">Блоктау экранында, Android Auto және Bluetooth-та ағымдағы жолды көрсетеді</string>
   <string name="morphe_music_lyrics_miniplayer_title">Миниплеер мәтіндерін көрсету</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Миниплеерде ағымдағы жолды көрсетеді, ал трек субтитрге ауысады</string>
+  <string name="morphe_music_lyrics_player_live_title">Трек атауының астында тікелей мәтінді көрсету</string>
+  <string name="morphe_music_lyrics_player_live_summary">Ән атауы мен орындаушының астында синхронды бір жолды караоке алдын ала қарамасын көрсетеді. Тек белсенді аударманы, тек романизацияны немесе қос режимді қолдайды</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Мәтін алынуда</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Ән басталуда</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Музыка басталады</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Интро</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Жақында басталады</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Инструменталды</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Инструменталды үзіліс</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Музыкалық үзіліс</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Интерлюдия</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Мәтін аяқталды</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Мәтіннің соңы</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Инструменталды аутро</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Аутро</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Ән атауының/орындаушысының форматы</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Miniplayer және MediaSession-да мәтінмен бірге көрсетілетін тректің форматы. {t} — атауы, {a} — орындаушысы және {v} — нұсқасы, мысалы, Acoustic, егер мәтін көзі оны ұсынса. Екі нүкте арасындағы мәтін тек оның ішіндегі әрбір айнымалының мәні болғанда ғана көрсетіледі; жай нүкте үшін \\: жазыңыз. Әр жол кезекпен көрсетіледі және мәтін өзгерген сайын келесісіне ауысады</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Мәтін жолының форматы</string>

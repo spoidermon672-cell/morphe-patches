@@ -119,9 +119,9 @@ Dəyişikliklərə aşağıdakılar daxildir:
 • Shorts cərgələri yüklənmə vaxtlarını hələ də göstərə bilər
 • Avtomobil tərtibatı ilə işləmir"</string>
   <string name="morphe_hide_video_thumbnail_title">Video miniatürün gizlət</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Video etiketlərini gizlət</string>
-  <string name="morphe_hide_video_labels_summary">\'Avtomatik dublyaj edilmiş\' / \'Dublyaj edilmiş\', \'Komissiya qazanır\', \'Hayp edilib\', \'İnsanlar həmçinin izləyiblər\', \'məhsul(lar)\' və \'Bunu da bəyənə bilərsiniz\' kimi etiketləri gizlədir</string>
+  <string name="morphe_hide_video_labels_summary">\'Avtomatik dublyaj edilmiş\' / \'Dublyaj edilmiş\', \'Komissiya qazanır\', \'Hayp edilib\', \'Yeni\', \'İnsanlar həmçinin izləyiblər\', \'məhsul(lar)\' və \'Bunu da bəyənə bilərsiniz\' kimi etiketləri gizlədir</string>
   <string name="morphe_hide_view_count_title">Baxış sayını gizlət</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Məhdudiyyətlər:
@@ -1230,6 +1230,7 @@ Tənzimləmələrə daxil olmaq üçün Ümumi → Alət Cərgəsi→ Tənzimlə
   <string name="morphe_shorts_player_screen_title">Shorts oynadıcı</string>
   <string name="morphe_shorts_player_screen_summary">Shorts oynadıcıda hansı elementlər görünür seç</string>
   <string name="morphe_disable_shorts_double_tap_to_like_title">Bəyənmək üçün cüt toxunuşu qapat</string>
+  <string name="morphe_disable_shorts_horizontal_swiping_title">Üfüqi sürüşdürməni bağla</string>
   <string name="morphe_hide_shorts_ai_button_title">Sİ düyməsini gizlət</string>
   <string name="morphe_hide_shorts_auto_dubbed_label_title">\'Avtomatik dublyaj olunub\' etiketini gizlət</string>
   <string name="morphe_hide_shorts_effect_button_title">Effekt düyməsini gizlət</string>
@@ -1418,6 +1419,9 @@ Avtomobil tərtibatı
   <string name="morphe_change_start_page_entry_your_clips">Klipləriniz</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Açılışda davam etdirməyi qapat</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Gizli rejimdə sürüşdürməni aktivləşdir</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Baxış tarixçənizdən istifadə etmədən gizli rejimdə tövsiyə olunan Shorts-ları göstərir</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shorts-u bununla aç</string>
   <string name="morphe_shorts_player_type_shorts">Shorts oynadıcı</string>

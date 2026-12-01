@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Audio/video o\'zgartirgichni yoqish</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Audio trek versiyasi va rasmiy musiqa videosini almashtirishga harakat qilib ko\'ring</string>
+  <string name="morphe_music_audio_video_switch_no_video">Ushbu qo\'shiq uchun musiqa videosi topilmadi</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Ushbu musiqa videosi uchun qo\'shiq topilmadi</string>
   <string name="morphe_music_auto_song_version_title">Har doim qo\'shiq versiyasini ijro etish</string>
   <string name="morphe_music_auto_song_version_summary">Navbatdagi rasmiy musiqa videolarini mos keladigan qo\'shiq bilan almashtiradi. Ilova sozlamalaridagi \'Musiqa videolarini ijro etmaslik\' funksiyasi yoqilgan bo\'lishi kerak. To\'liq mos kelmaydigan treklar o\'zgarishsiz qoladi</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Talab qilinadigan cookie-lar: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Sec
   <string name="morphe_music_lyrics_mediasession_summary">Bloklash ekrani, Android Auto va Bluetooth-da joriy satrni ko\'rsatadi</string>
   <string name="morphe_music_lyrics_miniplayer_title">Miniplayer matnlarini ko\'rsatish</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Miniplayerda joriy satrni ko\'rsatadi, trek subtitle qismiga ko\'chirilgan</string>
+  <string name="morphe_music_lyrics_player_live_title">Jonlar matnini trek nomining ostida ko\'rsatish</string>
+  <string name="morphe_music_lyrics_player_live_summary">Qo\'shiq nomi va ijrochining ostida sinxronlashtirilgan bir qatorli karaoke previewni ko\'rsatadi. Faqat aktiv tarjima, faqat romanizatsiya yoki dual rejimda ishlaydi</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Matnlar yuklanmoqda</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Qo\'shiq boshlanmoqda</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Musiqa boshlanmoqda</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Kirish</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Tez orada boshlanadi</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumental tanaffus</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Musiqiy tanaffus</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interlyudiya</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Matn tugadi</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Matn yakuni</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumental yakun</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Yakun</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Qo\'shiq nomi/ijrochi formati</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Miniplayer va MediaSession-da matnlar bilan ko\'rsatiladigan trek formati. {t} - bu nomi, {a} - ijrochi va {v} - versiya, masalan, Acoustic, agar matnlar manbai uni taqdim etsa. Ikki nuqta orasidagi matn faqat ichidagi barcha o\'zgaruvchilar qiymatga ega bo\'lgandagina ko\'rsatiladi; oddiy ikki nuqta uchun \\: yozing. Har bir qator navbat bilan ko\'rsatiladi va matn o\'zgarganda keyingisiga o\'tadi</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Matn qatori formati</string>

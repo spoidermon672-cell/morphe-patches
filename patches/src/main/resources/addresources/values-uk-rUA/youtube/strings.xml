@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Панелі Shorts можуть досі показувати час завантаження
 • Не працює з автомобільним макетом"</string>
   <string name="morphe_hide_video_thumbnail_title">Приховати мініатюру відео</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Приховати мітки відео</string>
-  <string name="morphe_hide_video_labels_summary">Приховує мітки на кшталт \"Автодубляж\" / \"Дубляж\", \"Отримує комісію\", \"Hyped\", \"Люди також дивилися\", \"товар(и)\" та \"Вам також може сподобатися\"</string>
+  <string name="morphe_hide_video_labels_summary">Приховує мітки на кшталт \"Автодубляж\" / \"Дубляж\", \"Отримує комісію\", \"Hyped\", \"Нове\", \"Люди також дивилися\", \"товар(и)\" та \"Вам також може сподобатися\"</string>
   <string name="morphe_hide_view_count_title">Приховати кількість переглядів</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Обмеження:
@@ -1230,7 +1230,7 @@ Second \"item\" text"</string>
   <string name="morphe_shorts_player_screen_title">Плеєр Shorts</string>
   <string name="morphe_shorts_player_screen_summary">Виберіть, які компоненти будуть показуватися у плеєрі Shorts</string>
   <string name="morphe_disable_shorts_double_tap_to_like_title">Вимкнути подвійне натискання для вподобання</string>
-  <string name="morphe_disable_shorts_horizontal_swiping_title">Вимкнути горизонтальне прокручування</string>
+  <string name="morphe_disable_shorts_horizontal_swiping_title">Вимкнути горизонтальні жести</string>
   <string name="morphe_hide_shorts_ai_button_title">Приховати кнопку \"ШІ\"</string>
   <string name="morphe_hide_shorts_auto_dubbed_label_title">Приховати мітку \"Дубляж\"</string>
   <string name="morphe_hide_shorts_effect_button_title">Приховати кнопку \"Ефект\"</string>
@@ -1418,6 +1418,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">Ваші кліпи</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Вимкнути відновлення відтворення під час запуску</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Увімкнути прокручування в режимі інкогніто</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Показує рекомендовані Shorts у режимі інкогніто без використання історії переглядів</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Відкривати Shorts через</string>
   <string name="morphe_shorts_player_type_shorts">Плеєр Shorts</string>
@@ -1438,12 +1441,12 @@ Second \"item\" text"</string>
   <string name="morphe_skip_live_shorts_summary">Пропускає прямі трансляції, що з\'являються в стрічці Shorts</string>
   <!-- layout.shortsactionbuttons.shortsActionButtonsPatch -->
   <string name="morphe_shorts_clear_screen_button_title">Показувати кнопку очищення екрана</string>
-  <string name="morphe_shorts_clear_screen_button_summary">Відображає кнопку під кнопкою меню плеєра Shorts, яка приховує все поверх Short, так само як функція «Очистити екран» у меню</string>
-  <string name="morphe_shorts_clear_screen_button_label">Прозорий</string>
+  <string name="morphe_shorts_clear_screen_button_summary">Показує кнопку під кнопкою меню плеєра Shorts, яка приховує все поверх відео Shorts, так само як пункт \"Очистити екран\" у меню</string>
+  <string name="morphe_shorts_clear_screen_button_label">Очистити</string>
   <string name="morphe_shorts_hide_action_button_labels_title">Приховати підписи кнопок дій</string>
   <string name="morphe_shorts_hide_action_button_labels_summary_on">Підписи кнопок дій Shorts приховано, відображається кількість лайків та коментарів</string>
   <string name="morphe_shorts_hide_action_button_labels_summary_off">Підписи кнопок дій Shorts відображаються</string>
-  <string name="morphe_shorts_download_action_button_title">Показати кнопку \"Завантажити\"</string>
+  <string name="morphe_shorts_download_action_button_title">Показувати кнопку \"Завантажити\"</string>
   <string name="morphe_shorts_download_action_button_summary">Відображає кнопку завантаження під кнопкою меню плеєра Shorts</string>
   <!-- layout.playbackinfeeds.playbackInFeedsPatch -->
   <string name="morphe_playback_in_feeds_title">Відтворення в стрічках</string>
@@ -2067,14 +2070,14 @@ AVC (H.264)
   <string name="morphe_ghost_play_auto_search_title">Авторежим привида для відео з пошуку</string>
   <string name="morphe_ghost_play_auto_search_summary">Автоматично дивиться відео, відкриті з результатів пошуку, у режимі привида</string>
   <string name="morphe_ghost_play_external_links_title">Відео, відкриті з інших застосунків</string>
-  <string name="morphe_ghost_play_external_links_entry_normal">Відкрити як зазвичай</string>
+  <string name="morphe_ghost_play_external_links_entry_normal">Відкривати як зазвичай</string>
   <string name="morphe_ghost_play_external_links_entry_ask">Запитувати щоразу</string>
   <string name="morphe_ghost_play_external_links_entry_ghost">Завжди відкривати в режимі привида</string>
   <string name="morphe_ghost_play_external_links_open_ghost">Відкрити в режимі привида</string>
   <string name="morphe_ghost_play_external_links_open_ghost_hint">Не впливає на історію переглядів або рекомендації</string>
-  <string name="morphe_ghost_play_external_links_open_normally_hint">Збережено в історію переглядів, як зазвичай</string>
+  <string name="morphe_ghost_play_external_links_open_normally_hint">Зберігається в історії переглядів, як зазвичай</string>
   <string name="morphe_ghost_play_external_links_remember">Запам\'ятати мій вибір</string>
-  <string name="morphe_ghost_play_external_links_remembered_toast">Збережено. Ви можете змінити це в налаштуваннях режиму Ghost</string>
+  <string name="morphe_ghost_play_external_links_remembered_toast">Збережено. Ви можете змінити це в налаштуваннях режиму привида</string>
   <string name="morphe_ghost_play_external_links_no_details">Не вдалося завантажити відомості про відео</string>
   <string name="morphe_ghost_play_manage_channels_title">Канали з автоматичним режимом привида</string>
   <string name="morphe_ghost_play_manage_channels_summary">Шукайте, додавайте, переглядайте та керуйте каналами, які завжди відтворюються в режимі привида</string>

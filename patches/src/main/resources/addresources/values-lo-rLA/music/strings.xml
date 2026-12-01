@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">ເປີດໃຊ້ການສະຫຼັບສຽງ/ວິດີໂອ</string>
   <string name="morphe_music_enable_audio_video_switch_summary">ລອງປ່ຽນເວີຊັນຂອງແທຣັກສຽງ ແລະ ມິວສິກວິດີໂອທາງການ</string>
+  <string name="morphe_music_audio_video_switch_no_video">ບໍ່ພົບມິວສິກວິດີໂອສຳລັບເພງນີ້</string>
+  <string name="morphe_music_audio_video_switch_no_audio">ບໍ່ພົບເພງສຳລັບມິວສິກວິດີໂອນີ້</string>
   <string name="morphe_music_auto_song_version_title">ຫຼິ້ນເວີຊັນຂອງເພງສະເໝີ</string>
   <string name="morphe_music_auto_song_version_summary">ປ່ຽນວິດີໂອເພງທາງການໃນລາຍການຖັດໄປດ້ວຍເພງທີ່ກົງກັນ. ຕ້ອງເປີດການຕັ້ງຄ່າແອັບ \'ບໍ່ຫຼິ້ນວິດີໂອເພງ\'. ເພງທີ່ບໍ່ມີຄູ່ທີ່ກົງກັນຈະບໍ່ມີການປ່ຽນແປງ</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">ສະແດງແຖວປັດຈຸບັນໃນໜ້າຈໍລັອກ, Android Auto ແລະ Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">ສະແດງເນື້ອເພງໃນ Miniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">ສະແດງແຖວປັດຈຸບັນໃນເຄື່ອງຫຼິ້ນຂະໜາດນ້ອຍ, ໂດຍຍ້າຍຊື່ເພງໄປໄວ້ທີ່ຄຳບັນຍາຍຍ່ອຍ</string>
+  <string name="morphe_music_lyrics_player_live_title">ສະແດງເນື້ອເພງສົດລຸ່ມຊື່ເພງ</string>
+  <string name="morphe_music_lyrics_player_live_summary">ສະແດງຕົວຢ່າງຄາຣາໂອເກ້ແບບແຖວດຽວທີ່ຊິງຄ໌ກັນລຸ່ມຊື່ເພງ ແລະ ສິນລະປິນ. ຕິດຕາມສະເພາະການແປທີ່ກຳລັງໃຊ້ງານ, ສະເພາະການທັບສັບ, ຫຼື ໂໝດຄູ່</string>
+  <string name="morphe_music_lyrics_player_live_fetching">ກຳລັງດຶງຂໍ້ມູນເນື້ອເພງ</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">ເພງກຳລັງເລີ່ມຕົ້ນ</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">ເພງກຳລັງເລີ່ມຕົ້ນ</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">ບົດນຳ</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">ຈະເລີ່ມຕົ້ນໃນໄວໆນີ້</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">ດົນຕີ</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">ຊ່ວງພັກດົນຕີ</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">ຊ່ວງພັກເພງ</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">ຊ່ວງເຊື່ອມ</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">ເນື້ອເພງສິ້ນສຸດລົງ</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">ຈົບເນື້ອເພງ</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">ດົນຕີປິດທ້າຍ</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">ທ່ອນປິດທ້າຍ</string>
   <string name="morphe_music_lyrics_mini_track_format_title">ຮູບແບບຊື່ເພງ/ສິລະປິນ</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">ຮູບແບບຂອງແທຣັກທີ່ສະແດງພ້ອມກັບເນື້ອເພງໃນ Miniplayer ແລະ MediaSession. {t} ແມ່ນຊື່ເພງ, {a} ແມ່ນສິລະປິນ ແລະ {v} ແມ່ນເວີຊັນ, ເຊັ່ນ Acoustic, ເມື່ອແຫຼ່ງເນື້ອເພງມີໃຫ້. ຂໍ້ຄວາມລະຫວ່າງສອງຈຸດຈະສະແດງກໍຕໍ່ເມື່ອທຸກຕົວປ່ຽນພາຍໃນນັ້ນມີຄ່າ; ຂຽນ \\: ສຳລັບຈຸດທຳມະດາ. ແຕ່ລະແຖວຈະຖືກສະແດງຕາມລຳດັບ, ໂດຍຈະປ່ຽນໄປເມື່ອເນື້ອເພງປ່ຽນ</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">ຮູບແບບແຖວຂອງເນື້ອເພງ</string>

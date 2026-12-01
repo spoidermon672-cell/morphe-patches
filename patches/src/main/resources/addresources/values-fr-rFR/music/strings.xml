@@ -118,10 +118,12 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Activer le bouton de bascule audio/vidéo</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Essayez de basculer entre la Version Audio et le Clip Vidéo Officiel</string>
+  <string name="morphe_music_audio_video_switch_no_video">Aucun clip vidéo trouvé pour cette chanson</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Aucune chanson trouvée pour ce clip vidéo</string>
   <string name="morphe_music_auto_song_version_title">Toujours lire la version audio de la chanson</string>
-  <string name="morphe_music_auto_song_version_summary">Remplace les clips musicaux officiels dans la file d\'attente par la chanson correspondante. Nécessite que le paramètre de l\'application \'Ne pas lire les clips musicaux\' soit activé. Les morceaux sans correspondance exacte restent inchangés.</string>
+  <string name="morphe_music_auto_song_version_summary">Remplace les clips vidéo officiels dans la file d\'attente par la chanson correspondante. Nécessite que le paramètre de l\'application \'Ne pas lire les clips vidéo\' soit activé. Les morceaux sans correspondance exacte restent inchangés.</string>
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">Téléchargez des vidéos, des podcasts ou des chansons avec des applications de téléchargement tierces</string>
+  <string name="morphe_external_downloader_screen_summary">Téléchargez des clips vidéo, des podcasts ou des chansons avec des applications de téléchargement tierces</string>
   <!-- 'Download' should be translated using the same localized wording YouTube displays for the menu. -->
   <string name="morphe_external_downloader_menu_title">Utiliser le téléchargeur externe pour le menu \'Télécharger\'</string>
   <string name="morphe_external_downloader_menu_summary">L\'option Télécharger des menus ouvre votre téléchargeur externe à la place</string>
@@ -210,15 +212,15 @@ Dossier d'exportation : %s"</string>
 
 Il fonctionne lors du passage automatique et lors du passage manuel, avec une option de basculement distincte pour chacun, située ci-dessus. Lors du passage automatique, le fondu commence quelques secondes avant la fin de la chanson"</string>
   <string name="morphe_music_crossfade_about_quirks_title">Limitations</string>
-  <string name="morphe_music_crossfade_about_quirks_summary">"Les clips musicaux sont lus uniquement en audio lorsque le fondu enchaîné est activé. Appuyez longuement sur le bouton 'Aléatoire' pour mettre le fondu enchaîné en pause et regarder la vidéo
+  <string name="morphe_music_crossfade_about_quirks_summary">"Les clips vidéo sont lus uniquement en audio lorsque le fondu enchaîné est activé. Appuyez longuement sur le bouton 'Aléatoire' pour mettre le fondu enchaîné en pause et regarder la vidéo
 
-Un clip musical qui démarre reste en mode vidéo jusqu'au morceau suivant
+Un clip vdéo qui démarre reste en mode vidéo jusqu'au morceau suivant
 
 Les chansons plus courtes que la durée du fondu ne bénéficient pas du fondu enchaîné
 
 L'écran de verrouillage ou la notification peut brièvement afficher un état obsolète au milieu d'une transition
 
-Mettre le fondu enchaîné en pause pour regarder un clip musical peut entraîner l'affichage d'un écran noir sur certaines vidéos. Mettre le fondu enchaîné en pause avant de sélectionner la chanson permet d'éviter ce problème"</string>
+Mettre le fondu enchaîné en pause pour regarder un clip vidéo peut entraîner l'affichage d'un écran noir sur certaines vidéos. Mettre le fondu enchaîné en pause avant de sélectionner la chanson permet d'éviter ce problème"</string>
   <string name="morphe_music_crossfade_about_unsupported_title">Non pris en charge</string>
   <string name="morphe_music_crossfade_about_unsupported_summary">Casting ou duplication audio (Chromecast, duplication de l\'écran ou audio)</string>
   <string name="morphe_music_crossfade_about_credit_title">Crédit</string>
@@ -769,6 +771,21 @@ Cookies nécessaires : SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PA
   <string name="morphe_music_lyrics_mediasession_summary">Affiche la ligne en cours sur l\'écran de verrouillage, Android Auto et Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Afficher les paroles dans le mini-lecteur</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Affiche la ligne en cours dans le mini-lecteur, avec le titre déplacé vers le sous-titre</string>
+  <string name="morphe_music_lyrics_player_live_title">Afficher les paroles en direct sous le titre du morceau</string>
+  <string name="morphe_music_lyrics_player_live_summary">Affiche un aperçu karaoké synchronisé sur une seule ligne sous le titre de la chanson et nom de l\'artiste. Suit le mode actif : traduction uniquement, romanisation uniquement ou mode double</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Récupération des paroles</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">La chanson commence</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Démarrage de la musique</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Commence bientôt</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Pause instrumentale</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Pause musicale</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interlude</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Paroles terminées</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Fin des paroles</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Outro instrumentale</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format titre de la chanson/artiste</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Format du morceau affiché avec les paroles dans le mini-lecteur et la MediaSession. {t} est le titre, {a} est l\'artiste et {v} est la version, comme \'Acoustique\', lorsque la source des paroles en fournit une. Le texte entre deux deux-points est affiché uniquement lorsque chaque variable qu\'il contient a une valeur ; écrivez \\: pour un deux-points simple. Chaque ligne est affichée à tour de rôle, en passant à la suivante à chaque changement de paroles</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format de la ligne de paroles</string>

@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">چالاککردنی گۆڕینی دەنگ/ڤیدیۆ</string>
   <string name="morphe_music_enable_audio_video_switch_summary">هەوڵ بدە وەشانی تراکی دەنگ و ڤیدیۆی فەرمی مۆسیقا بگۆڕیت</string>
+  <string name="morphe_music_audio_video_switch_no_video">هیچ ڤیدیۆی موزیکێک بۆ ئەم گۆرانییە نەدۆزرایەوە</string>
+  <string name="morphe_music_audio_video_switch_no_audio">هیچ گۆرانییەک بۆ ئەم ڤیدیۆی موزیکە نەدۆزرایەوە</string>
   <string name="morphe_music_auto_song_version_title">هەمیشە وەشانەکەی گۆرانی لکێنە</string>
   <string name="morphe_music_auto_song_version_summary">ڤیدیۆکۆلیپەکانی فەرمی لە ڕیزبەندییەکەدا دەگۆڕێت بۆ گۆرانییە هاوتەریبەکەی. پێویستە ڕێکخستنی ئەپڵیکەیشنی \'Don\'t play music videos\' چالاک بێت. ئەو گۆرانیانەی کە هاوتەریبێکی وردیان نییە بەبێ گۆڕان دەمێننەوە</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">دێڕی ئێستا لە شاشەی قفڵ، Android Auto و Bluetooth پیشان دەدات</string>
   <string name="morphe_music_lyrics_miniplayer_title">پیشاندانی تێکستی مینیپڵەیەر</string>
   <string name="morphe_music_lyrics_miniplayer_summary">هێڵی ئێستا لە مینیپڵەیەردا پیشان دەدات، لەگەڵ گواستنەوەی تڕاکەکە بۆ ژێرنووسەکە</string>
+  <string name="morphe_music_lyrics_player_live_title">نیشاندانی تێکستی ڕاستەوخۆ لە خوار ناونیشانی گۆرانییەکە</string>
+  <string name="morphe_music_lyrics_player_live_summary">پێشنพัฒارێکی کاراوکێ یەکدێژی هاوسنگدراو لە خوار ناونیشانی گۆرانی و ئەستێدەکە نیشان دەدات. تەنها شوێن وەرگێڕانی چالاک، تەنها ڕۆمانایزەشن، یان شێوازی دوولایەنە دەکەوێت</string>
+  <string name="morphe_music_lyrics_player_live_fetching">هێنانی تێکستەکان</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">گۆرانییەکە دەست پێدەکات</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">مۆسیقا دەست پێدەکات</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">پێشەکی</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">بەزوودی دەست پێدەکات</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">ئامرازی مۆسیقا</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">پشکی ئامرازی مۆسیقا</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">پشکی مۆسیقا</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">ناوبەست</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">تێکستەکە کۆتایی هات</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">کۆتایی تێکستەکە</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">کۆتایی ئامرازی</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">کۆتایی</string>
   <string name="morphe_music_lyrics_mini_track_format_title">فۆرماتی ناونیشانی گۆرانی/هونەرمەند</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">فۆرماتی تڕاکەکە کە لەگەڵ تێکستەکە لە مینیپڵەیەر و MediaSession پیشان دەدرێت. {t} ناونیشانەکەیە، {a} هونەرمەندەکەیە و {v} وەشانەکەیە، وەک Acoustic، کاتێک سەرچاوەی تێکستەکە دانەیە. تێکستی نێوان دوو کۆلۆن تەنها کاتێک پیشان دەدرێت کە هەموو گۆڕاوەکانی ناوەوەی بەهایان هەبێت؛ بۆ کۆلۆنێکی ئاسایی \\: بنوسە. هەر دێڕێک بە ڕیزبەندی پیشان دەدرێت و دەگۆڕێت هەر کاتێک تێکستەکە بگۆڕێت</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">فۆرماتی دێڕی تێکست</string>

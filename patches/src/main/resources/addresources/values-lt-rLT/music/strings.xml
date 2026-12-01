@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Įgalinti garso / vaizdo perjungimą</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Bandyti perjungti garso takelio versiją ir oficialų muzikinį vaizdo įrašą</string>
+  <string name="morphe_music_audio_video_switch_no_video">Šiai dainai muzikinio klipo nerasta</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Šiam muzikinio klipui dainos nerasta</string>
   <string name="morphe_music_auto_song_version_title">Visada groti dainos versiją</string>
   <string name="morphe_music_auto_song_version_summary">Pakeičia oficialius muzikos vaizdo įrašus eilėje atitinkama daina. Reikia, kad programos nustatymas „Negroti muzikos vaizdo įrašų“ būtų įjungtas. Takeliai be tikslaus sutapimo lieka nepakitinti</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Reikalingi slapukai: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPI
   <string name="morphe_music_lyrics_mediasession_summary">Rodo dabartinę eilutę užrakinimo ekrane, „Android Auto“ ir „Bluetooth“ įrenginiuose</string>
   <string name="morphe_music_lyrics_miniplayer_title">Rodyti mini grotuvo dainų tekstus</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Rodo esamą eilutę mini grotuve, perkeliant takelį į subtitrą</string>
+  <string name="morphe_music_lyrics_player_live_title">Rodyti tiesiogines dainos žodžius po taknio pavadinimo</string>
+  <string name="morphe_music_lyrics_player_live_summary">Rodo sinchronizuotą vienos eilutės karaoke peržiūrą po dainos pavadinimo ir atlikėjo. Veikia tik aktyviam vertimui, tik romanizacijai arba dvigubam režimui</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Gaunami dainos žodžiai</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Daina prasideda</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Muzika prasidedama</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Įvadas</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Greitai prasidės</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentalinė</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentalinė pertrauka</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Muzikinė pertrauka</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Tarpinis fragmentas</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Žodžiai baigėsi</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Žodžių pabaiga</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentali pabaigimas</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Pabaigimas</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Dainos pavadinimo ir atlikėjo formatas</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Takelio formatas, rodomas kartu su dainų tekstais mini grotuve ir „MediaSession“. {t} – pavadinimas, {a} – atlikėjas, {v} – versija (pvz., Acoustic), jei dainų tekstų šaltinis ją pateikia. Tekstas tarp dviejų dvitaškių rodomas tik tada, kai kiekvienas jame esantis kintamasis turi reikšmę; paprastam dvitaškiui rašykite \\:. Kiekviena eilutė rodoma po vieną, pereinant prie kitos kiekvieną kartą, kai pasikeičia dainos tekstas</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Dainos žodžių eilutės formatas</string>

@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Рафтовете със Shorts все още могат да показват времето на качване
 • Не работи с автомобилен интерфейс"</string>
   <string name="morphe_hide_video_thumbnail_title">Скриване на видео миниатюрата</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Скриване на етикетите на видеоклиповете</string>
-  <string name="morphe_hide_video_labels_summary">Скрива етикети като „Автоматично дублиран“ / „Дублиран“, „Печели комисиона“, „Хайп“, „Хората гледат още“, „продукт(и)“ и „Може също да харесате“</string>
+  <string name="morphe_hide_video_labels_summary">Скрива етикети като \"Автоматично дублиран\" / \"Дублиран\", \"Печели комисионна\", \"Хайпнат\", \"Ново\", \"Хората гледаха също\", \"продукт(и)\" и \"Може също да ви хареса\"</string>
   <string name="morphe_hide_view_count_title">Скриване на броя гледания</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Ограничения:
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">Ваши клипове</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Деактивирай възстановяването при стартиране</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Разрели скролиране в инкогнито</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Показва препоръчани Shorts, докато сте в инкогнито, без да използва историята на гледане</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Отваряне на Shorts с</string>
   <string name="morphe_shorts_player_type_shorts">Плейър за Shorts</string>

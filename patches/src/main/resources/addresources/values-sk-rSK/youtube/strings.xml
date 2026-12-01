@@ -119,9 +119,9 @@ Zmeny zahŕňajú:
 • V policiach Shorts sa môžu stále zobrazovať časy nahrania
 • Nefunguje s rozložením pre automobily"</string>
   <string name="morphe_hide_video_thumbnail_title">Skryť miniatúru videa</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Skryť označenia videí</string>
-  <string name="morphe_hide_video_labels_summary">Skrýva označenia ako \'Automatický dabing\' / \'Dabované\', \'Zarába províziu\', \'Vychytené\', \'Ľudia si pozreli aj\', \'produkt(y)\' a \'Mohlo by sa vám páčiť\'</string>
+  <string name="morphe_hide_video_labels_summary">Skryje označenia ako „Automaticky dabované“ / „Dabované“, „Zarába províziu“, „Propagované“, „Nový“, „Ľudia sledovali aj“, „produkt(y)“ a „Mohlo by vás zaujať“</string>
   <string name="morphe_hide_view_count_title">Skryť počet zhliadnutí</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Obmedzenia:
@@ -1417,6 +1417,9 @@ Rozloženie pre automobil
   <string name="morphe_change_start_page_entry_your_clips">Vaše videá</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Zakázať obnovenie spustenia</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Povoliť prehliadanie v inkognito režime</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Zobrazuje odporúčané Shorts v inkognito režime bez použitia histórie sledovania</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Otvoriť Shorts v</string>
   <string name="morphe_shorts_player_type_shorts">Prehrávač Shorts</string>

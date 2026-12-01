@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">تفعيل تبديل الصوت/الفيديو</string>
   <string name="morphe_music_enable_audio_video_switch_summary">محاولة التبديل بين إصدار المسار الصوتي والفيديو الموسيقي الرسمي</string>
+  <string name="morphe_music_audio_video_switch_no_video">لم يتم العثور على فيديو موسيقي لهذه الأغنية</string>
+  <string name="morphe_music_audio_video_switch_no_audio">لم يتم العثور على أغنية لهذا الفيديو الموسيقي</string>
   <string name="morphe_music_auto_song_version_title">تشغيل نسخة الأغنية دائماً</string>
   <string name="morphe_music_auto_song_version_summary">يستبدل مقاطع الفيديو الموسيقية الرسمية في قائمة الانتظار بالأغنية المطابقة. يتطلب تفعيل إعداد التطبيق \"عدم تشغيل مقاطع الفيديو الموسيقية\". تظل المسارات التي لا تملك تطابقاً تاماً دون تغيير</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">يعرض السطر الحالي على شاشة القفل، وAndroid Auto والبلوتوث</string>
   <string name="morphe_music_lyrics_miniplayer_title">إظهار الكلمات في المشغّل المصغّر</string>
   <string name="morphe_music_lyrics_miniplayer_summary">يعرض السطر الحالي في المشغل المصغر، مع تحريك المسار إلى العنوان الفرعي</string>
+  <string name="morphe_music_lyrics_player_live_title">إظهار كلمات الأغاني المباشرة أسفل عنوان المسار</string>
+  <string name="morphe_music_lyrics_player_live_summary">يعرض معاينة كاريوكي متزامنة من سطر واحد أسفل عنوان الأغنية والفنان. يتبع الترجمة النشطة فقط، أو الرومنة فقط، أو الوضع المزدوج</string>
+  <string name="morphe_music_lyrics_player_live_fetching">جاري جلب كلمات الأغاني</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">الأغنية تبدأ الآن</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">بداية الموسيقى</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">مقدمة</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">ستبدأ قريبًا</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">موسيقى فقط</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">فاصل موسيقي آلي</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">فاصل موسيقي</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">فاصل</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">انتهت الكلمات</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">نهاية الكلمات</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">خاتمة موسيقية</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">خاتمة</string>
   <string name="morphe_music_lyrics_mini_track_format_title">تنسيق عنوان الأغنية/الفنان</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">تنسيق المسار المعروض مع كلمات الأغاني في المشغل المصغر وMediaSession. {t} هو العنوان، و{a} هو الفنان و{v} هو الإصدار، مثل Acoustic، عندما يوفر مصدر كلمات الأغاني ذلك. النص الموجود بين نقطتين رأسيتين يظهر فقط عندما يكون لكل متغير بداخله قيمة؛ اكتب \\: لنقطة رأسية عادية. يتم عرض كل سطر بدوره، وينتقل السطر عند تغيير كلمات الأغاني</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">تنسيق سطر كلمات الأغاني</string>

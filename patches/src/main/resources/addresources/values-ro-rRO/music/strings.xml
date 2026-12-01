@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Activează comutarea audio/video</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Încearcă să comute între versiunea audio și videoclipul muzical oficial</string>
+  <string name="morphe_music_audio_video_switch_no_video">Nu a fost găsit niciun videoclip muzical pentru această piesă</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Nu a fost găsită nicio piesă pentru acest videoclip muzical</string>
   <string name="morphe_music_auto_song_version_title">Redu întotdeauna versiunea melodiei</string>
   <string name="morphe_music_auto_song_version_summary">Înlocuiește videoclipurile muzicale oficiale din coadă cu melodia corespunzătoare. Necesită ca setarea aplicației „Nu reda videoclipuri muzicale” să fie activată. Piesele fără o potrivire exactă rămân neschimbate</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -764,6 +766,21 @@ Cookie-uri necesare: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPI
   <string name="morphe_music_lyrics_mediasession_summary">Afișează linia curentă pe ecranul de blocare, Android Auto și Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Afișați versurile în miniplayer.</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Afișează linia curentă în miniplayer, cu piesa mutată în subtitlu</string>
+  <string name="morphe_music_lyrics_player_live_title">Afișează versurile în timp real sub titlul piesei</string>
+  <string name="morphe_music_lyrics_player_live_summary">Afișează o previzualizare karaoke sincronizată pe un singur rând sub titlul piesei și artist. Urmează doar traducerea activă, doar romanizarea sau modul dual</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Se preiau versurile</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Piesa începe</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Muzica începe</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Începe curând</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Pauză instrumentală</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Pauză muzicală</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interludiu</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Versurile s-au încheiat</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Sfârșitul versurilor</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Outro instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format titlu piesă/artist</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Formatul piesei afișate împreună cu versurile în miniplayer și MediaSession. {t} este titlul, {a} este artistul și {v} este versiunea, cum ar fi Acoustic, atunci când sursa versurilor furnizează una. Textul dintre două puncte este afișat doar atunci când fiecare variabilă din interiorul acestuia are o valoare; scrieți \\: pentru două puncte simple. Fiecare linie este afișată pe rând, trecând mai departe ori de câte ori versul se schimbă</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format linie vers</string>

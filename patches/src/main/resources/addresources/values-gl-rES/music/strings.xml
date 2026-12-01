@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Activar o cambio de audio/vídeo</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Tenta cambiar entre a versión da pista de audio e o vídeo musical oficial</string>
+  <string name="morphe_music_audio_video_switch_no_video">Non se atopou ningún videoclip para esta canción</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Non se atopou ningunha canción para este videoclip</string>
   <string name="morphe_music_auto_song_version_title">Reproducir sempre a versión da canción</string>
   <string name="morphe_music_auto_song_version_summary">Substitúe os videoclips oficiais na cola pola canción correspondente. Require que a configuración da aplicación \'Non reproducir videoclips\' estea activada. As pistas sen unha correspondencia exacta non se alteran</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Cookies necesarias: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPIS
   <string name="morphe_music_lyrics_mediasession_summary">Amosa a liña actual na pantalla de bloqueo, Android Auto e Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Mostrar letras no miniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Mostra a liña actual no reprodutor minimizado, coa pista movida ao subtítulo</string>
+  <string name="morphe_music_lyrics_player_live_title">Amosar letras en directo debaixo do título da pista</string>
+  <string name="morphe_music_lyrics_player_live_summary">Amosa unha vista previa de karaoke sincronizada dunha soa liña debaixo do título da canción e do artista. Segue só a tradución activa, só a romanización ou o modo dual</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Obtendo letras</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">A canción está empezando</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">A música comeza</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Comeza pronto</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Interrupción instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Interrupción musical</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interludio</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">A letra rematou</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Fin da letra</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Outro instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Formato de título da canción/artista</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Formato da pista que se mostra coa letra no reprodutor minimizado e na MediaSession. {t} é o título, {a} é o artista e {v} é a versión, como Acústica, cando a fonte da letra proporciona unha. O texto entre dous puntos só se mostra cando cada variable dentro del ten un valor; escriba \\: para un punto normal. Cada liña móstrase a súa vez, avanzando sempre que a letra cambie</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Formato da liña da letra</string>

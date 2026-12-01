@@ -119,9 +119,9 @@ A változások ezeket tartalmazzák:
 • A Shorts-polcok továbbra is megjeleníthetik a feltöltési időket
 • Nem működik az autós elrendezéssel"</string>
   <string name="morphe_hide_video_thumbnail_title">Videó bélyegkép elrejtése</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Videócímkék elrejtése</string>
-  <string name="morphe_hide_video_labels_summary">Elrejti az olyan címkéket, mint az \"Automatikusan szinkronizálva\" / \"Szinkronizált\", \"Jutalékot keres\", \"Felkapott\", \"Ezt mások is nézték\", \"termék(ek)\" és \"Ez is érdekelhet\"</string>
+  <string name="morphe_hide_video_labels_summary">Elrejti olyan címkéket, mint az \"Auto-dubbed\" / \"Dubbed\", \"Earns commission\", \"Hyped\", \"New\", \"People also watched\", \"product(s)\" és \"You might also like\"</string>
   <string name="morphe_hide_view_count_title">Megtekintések számának elrejtése</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Korlátozások:
@@ -1419,6 +1419,9 @@ Autós elrendezés
   <string name="morphe_change_start_page_entry_your_clips">A saját klipjeid</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">A Shorts lejátszás folytatásának letiltása</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Görgetés engedélyezése inkognitó módban</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Ajánlott Shorts videók megjelenítése inkognitó módban, a nézési előzmények használata nélkül</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shorts megnyitása ezzel:</string>
   <string name="morphe_shorts_player_type_shorts">Shorts lejátszó</string>

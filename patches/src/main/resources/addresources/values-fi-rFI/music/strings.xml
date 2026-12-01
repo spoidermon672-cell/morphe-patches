@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Ota ääni-/videovaihto käyttöön</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Yritä vaihtaa ääniraidan versiota ja virallista musiikkivideota</string>
+  <string name="morphe_music_audio_video_switch_no_video">Tälle kappaleelle ei löytynyt musiikkivideota</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Tälle musiikkivideolle ei löytynyt kappaletta</string>
   <string name="morphe_music_auto_song_version_title">Toista aina kappaleversio</string>
   <string name="morphe_music_auto_song_version_summary">Korvaa jonossa olevat viralliset musiikkivideot vastaavalla kappaleella. Edellyttää, että sovelluksen asetus \"Älä toista musiikkivideoita\" on päällä. Kappaleet, joille ei löydy tarkkaa vastinetta, jätetään ennalleen</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Vaaditut evästeet: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPIS
   <string name="morphe_music_lyrics_mediasession_summary">Näyttää nykyisen rivin lukitusnäytöllä, Android Autossa ja Bluetoothissa</string>
   <string name="morphe_music_lyrics_miniplayer_title">Näytä minisoittimen lyriikat</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Näyttää nykyisen rivin mini-soittimessa, jossa kappale siirretty tekstitykseen</string>
+  <string name="morphe_music_lyrics_player_live_title">Näytä reaaliaikaiset sanoitukset kappaleen nimen alla</string>
+  <string name="morphe_music_lyrics_player_live_summary">Näyttää synkronoidun yhden rivin karaoke-esikatselun kappaleen nimen ja artistin alla. Seuraa vain aktiivista käännöstä, vain romanisointia tai kaksoistilaa</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Haetaan sanoituksia</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Kappale alkaa</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Musiikki alkaa</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Alkaa pian</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentaali</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentaalivälisoitto</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Musiikkitauko</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Välisoitto</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Sanoitukset päättyivät</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Sanoitusten loppu</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentaalinen loppuosa</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Loppuosa</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Kappaleen nimi/artisti-muoto</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Kappaleen muoto, joka näytetään sanoitusten kanssa pienessä soittimessa ja MediaSessionissa. {t} on otsikko, {a} on artisti ja {v} on versio, kuten Acoustic, jos sanoitusten lähde antaa sellaisen. Kahden kaksoispisteen välinen teksti näytetään vain, kun jokaisella sen sisällä olevalla muuttujalla on arvo; kirjoita \\: tavallista kaksoispistettä varten. Jokainen rivi näytetään vuorotellen, ja se vaihtuu aina, kun sanoitus muuttuu</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Sanoitusrivin muoto</string>

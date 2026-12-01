@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Shorts талбарт байршуулалтын хугацаа харагдаж магадгүй
 • Автомашины загвартай ажиллахгүй"</string>
   <string name="morphe_hide_video_thumbnail_title">Видеоны miniature-ийг нуух</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Видео шошгонуудыг нуух</string>
-  <string name="morphe_hide_video_labels_summary">\'Автоматаар орчуулсан\' / \'Орчуулсан\', \'Шимтгэл авдаг\', \'Хэт тодотгосон\', \'Бусад хүмүүс мөн үзсэн\', \'бүтээгдэхүүн(үүд)\' болон \'Танд бас таалагдаж магадгүй\' гэх мэт шошгонуудыг нууна</string>
+  <string name="morphe_hide_video_labels_summary">\'Автоматаар давхардсан\' / \'Давхардсан\', \'Шимтгэл авна\', \'Хайп\', \'Шинэ\', \'Бусад хүмүүс мөн үзсэн\', \'бүтээгдэхүүн(үүд)\' болон \'Танд мөн таалагдаж магадгүй\' гэх мэт шовруудыг нуух болно</string>
   <string name="morphe_hide_view_count_title">Үзэлтийн тоог нуух</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Хязгаарлалт:
@@ -1419,6 +1419,9 @@ OpenRouter.ai сайтыг нээхээр энд дарна уу"</string>
   <string name="morphe_change_start_page_entry_your_clips">Таны клипүүд</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Эхлэхэд үргэлжлүүлэн тоглуулахыг идэвхгүй болгох</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Нууц горимд гүйлгэхийг идэвхжүүлэх</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Таны үзсэн түүхийг ашиглалгүйгээр, нууц горимд байх үед санал болгох Shorts-уудыг харуулна</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shorts-ийг дараах хэрэгслээр нээх</string>
   <string name="morphe_shorts_player_type_shorts">Shorts тоглуулагч</string>

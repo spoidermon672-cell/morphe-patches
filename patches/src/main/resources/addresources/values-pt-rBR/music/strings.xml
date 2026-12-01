@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Ativar a troca de áudio/vídeo</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Tentar alternar entre a versão da faixa de áudio e o videoclipe oficial</string>
+  <string name="morphe_music_audio_video_switch_no_video">Nenhum videoclipe encontrado para esta música</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Nenhuma música encontrada para este videoclipe</string>
   <string name="morphe_music_auto_song_version_title">Sempre reproduzir a versão da música</string>
   <string name="morphe_music_auto_song_version_summary">Substitui videoclipes oficiais na fila pela música correspondente. Requer que a configuração do app \"Não reproduzir videoclipes\" esteja ativada. Faixas sem uma correspondência exata permanecem inalteradas</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -764,6 +766,21 @@ Cookies necessários: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAP
   <string name="morphe_music_lyrics_mediasession_summary">Mostra a linha atual na tela de bloqueio, Android Auto e Bluetooth </string>
   <string name="morphe_music_lyrics_miniplayer_title">Mostrar letras no miniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Mostra a linha atual no miniplayer, com a faixa movida para a legenda</string>
+  <string name="morphe_music_lyrics_player_live_title">Mostrar letras ao vivo abaixo do título da faixa</string>
+  <string name="morphe_music_lyrics_player_live_summary">Exibe uma prévia de karaokê de linha única sincronizada abaixo do título da música e do artista. Segue apenas a tradução ativa, apenas a romanização ou o modo duplo</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Buscando letras</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">A música está começando</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Iniciando música</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Introdução</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Começando em breve</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Intervalo instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Intervalo musical</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interlúdio</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Letra encerrada</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Fim da letra</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Outro instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Formato do título da música/artista</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Formato da faixa exibida com as letras no miniplayer e na MediaSession. {t} é o título, {a} é o artista e {v} é a versão, como Acústico, quando a fonte da letra fornece uma. O texto entre dois-pontos só é exibido quando cada variável dentro dele possui um valor; escreva \\: para um dois-pontos simples. Cada linha é exibida por vez, avançando sempre que a letra muda</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Formato da linha da letra</string>

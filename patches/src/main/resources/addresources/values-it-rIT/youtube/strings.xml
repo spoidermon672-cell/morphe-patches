@@ -119,9 +119,9 @@ I cambiamenti riguarderanno:
 • Le sezioni Shorts potrebbero ancora mostrare gli orari di caricamento
 • Non funziona con il layout automotive"</string>
   <string name="morphe_hide_video_thumbnail_title">Nascondi miniatura video</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Nascondi etichette video</string>
-  <string name="morphe_hide_video_labels_summary">Nasconde etichette come \'Doppiato automaticamente\' / \'Doppiato\', \'Guadagna commissioni\', \'In evidenza\', \'Guardati anche da altri\', \'prodotto(i)\' e \'Potrebbero piacerti\'</string>
+  <string name="morphe_hide_video_labels_summary">Nasconde etichette come \"Doppiaggio automatico\" / \"Doppiato\", \"Guadagna commissioni\", \"In tendenza\", \"Nuovo\", \"Altri hanno guardato\", \"prodotto(i)\" e \"Potrebbe piacerti anche\"</string>
   <string name="morphe_hide_view_count_title">Nascondi il numero di visualizzazioni</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Limitazioni:
@@ -1418,6 +1418,9 @@ Layout automotive
   <string name="morphe_change_start_page_entry_your_clips">Le tue clip</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Disabilita la ripresa all\'avvio</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Abilita lo scorrimento in incognito</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Mostra gli Shorts consigliati mentre sei in incognito, senza utilizzare la cronologia delle visualizzazioni</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Apri Shorts con</string>
   <string name="morphe_shorts_player_type_shorts">Lettore Shorts</string>

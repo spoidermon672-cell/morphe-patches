@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Shorts शेल्फ्स अभी भी अपलोड का समय दिखा सकते हैं
 • ऑटोमोटिव लेआउट के साथ काम नहीं करता है"</string>
   <string name="morphe_hide_video_thumbnail_title">वीडियो थंबनेल छुपाएं</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">वीडियो लेबल छिपाएँ</string>
-  <string name="morphe_hide_video_labels_summary">लेबल छिपाता है जैसे \'ऑटो-डब\' / \'डब\', \'कमीशन कमाता है\', \'हाइप्ड\', \'लोगों ने यह भी देखा\', \'उत्पाद(ओं)\' और \'आपको यह भी पसंद आ सकता है\'</string>
+  <string name="morphe_hide_video_labels_summary">\'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'New\', \'People also watched\', \'product(s)\' और \'You might also like\' जैसे लेबल छिपाता है</string>
   <string name="morphe_hide_view_count_title">व्यू काउंट छुपाएं</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"सीमाएँ:
@@ -1419,6 +1419,9 @@ OpenRouter.ai खोलने के लिए यहां टैप करे�
   <string name="morphe_change_start_page_entry_your_clips">आपके क्लिप</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">स्टार्टअप पर फिर से शुरू करने को अक्षम करें</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">इन्कॉग्निटो में स्क्रॉलिंग सक्षम करें</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">इन्कॉग्निटो के दौरान, आपकी वॉच हिस्ट्री का उपयोग किए बिना अनुशंसित Shorts दिखाता है</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">इसके साथ शॉर्ट्स खोलें</string>
   <string name="morphe_shorts_player_type_shorts">शॉर्ट्स प्लेयर</string>

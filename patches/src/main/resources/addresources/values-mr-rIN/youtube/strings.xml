@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Shorts शेल्व्सवर कदाचित अपलोड वेळ दिसू शकते
 • ऑटोमोटिव्ह लेआउटसह कार्य करत नाही"</string>
   <string name="morphe_hide_video_thumbnail_title">व्हिडिओ थंबनेल लपवा</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">व्हिडिओ लेबल्स लपवा</string>
-  <string name="morphe_hide_video_labels_summary">\'ऑटो-डब केलेले\' / \'डब केलेले\', \'कमिशन मिळवते\', \'हायप्ड\', \'लोकांनी हे देखील पाहिले\', \'उत्पादन(उत्पादने)\' आणि \'तुम्हाला हे देखील आवडेल\' सारखी लेबल्स लपवते</string>
+  <string name="morphe_hide_video_labels_summary">\'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'New\', \'People also watched\', \'product(s)\' आणि \'You might also like\' सारखे लेबल्स लपवते</string>
   <string name="morphe_hide_view_count_title">व्ह्यू काउंट लपवा</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"मर्यादा:
@@ -1419,6 +1419,9 @@ OpenRouter.ai उघडण्यासाठी येथे टॅप करा
   <string name="morphe_change_start_page_entry_your_clips">तुमचे क्लिप्स</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">सुरुवातीला पुन्हा सुरू करणे अक्षम करा</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">इन्कॉग्निटोमध्ये स्क्रोलिंग सक्षम करा</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">तुमच्या वॉच हिस्ट्रीचा वापर न करता, इन्कॉग्निटोमध्ये असताना शिफारस केलेले Shorts दाखवते</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shorts उघडा</string>
   <string name="morphe_shorts_player_type_shorts">Shorts प्लेयर</string>

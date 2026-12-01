@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • قفسه‌های Shorts ممکن است همچنان زمان بارگذاری را نشان دهند
 • با طرح‌بندی خودرویی کار نمی‌کند"</string>
   <string name="morphe_hide_video_thumbnail_title">پنهان‌کردن تصویر بندانگشتی ویدئو</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">پنهان کردن برچسب‌های ویدیو</string>
-  <string name="morphe_hide_video_labels_summary">برچسب‌هایی مانند «دوبله خودکار» / «دوبله‌شده»، «کمیسیون دریافت می‌کند»، «داغ»، «افراد همچنین تماشا کرده‌اند»، «محصول(ها)» و «شاید بپسندید» را پنهان می‌کند</string>
+  <string name="morphe_hide_video_labels_summary">برچسب‌هایی مانند \"دوبله خودکار\" / \"دوبله شده\"، \"کمیسیون می‌گیرد\"، \"پرطرفدار\"، \"جدید\"، \"دیگران همچنین تماشا کردند\"، \"محصول(ات)\" و \"شاید این‌ها را هم بپسندید\" را مخفی می‌کند</string>
   <string name="morphe_hide_view_count_title">پنهان‌کردن تعداد بازدید</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"محدودیت‌ها:
@@ -1418,6 +1418,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">کلیپ‌های شما</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">غیرفعال‌کردن ادامهٔ پخش هنگام راه‌اندازی</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">فعال کردن اسکرول در حالت ناشناس</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">نمایش Shorts پیشنهادی در حالت ناشناس، بدون استفاده از تاریخچه تماشای شما</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">بازکردن Shorts با</string>
   <string name="morphe_shorts_player_type_shorts">پخش‌کنندهٔ Shorts</string>

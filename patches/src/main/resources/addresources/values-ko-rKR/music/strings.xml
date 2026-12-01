@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">오디오/동영상 스위치 활성화하기</string>
   <string name="morphe_music_enable_audio_video_switch_summary">오디오 트랙 버전과 공식 뮤직비디오를 서로 전환할 수 있습니다</string>
+  <string name="morphe_music_audio_video_switch_no_video">이 곡에 대한 뮤직 비디오를 찾을 수 없습니다</string>
+  <string name="morphe_music_audio_video_switch_no_audio">이 뮤직 비디오에 대한 곡을 찾을 수 없습니다</string>
   <string name="morphe_music_auto_song_version_title">항상 곡 버전으로 재생</string>
   <string name="morphe_music_auto_song_version_summary">대기열의 공식 뮤직비디오를 일치하는 곡으로 바꿉니다. 앱 설정의 \'뮤직비디오 재생 안 함\'이 켜져 있어야 합니다. 정확히 일치하는 곡이 없는 트랙은 그대로 유지됨</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -771,6 +773,21 @@ LOGIN_INFO"</string>
   <string name="morphe_music_lyrics_mediasession_summary">잠금 화면, Android Auto 및 블루투스에서 현재 재생 중인 가사를 표시합니다</string>
   <string name="morphe_music_lyrics_miniplayer_title">미니 플레이어 가사 표시하기</string>
   <string name="morphe_music_lyrics_miniplayer_summary">미니 플레이어에 현재 가사 줄을 표시하고, 노래 정보를 제목 하단으로 이동합니다</string>
+  <string name="morphe_music_lyrics_player_live_title">트랙 제목 아래에 실시간 가사 표시</string>
+  <string name="morphe_music_lyrics_player_live_summary">곡 제목과 아티스트 아래에 동기화된 한 줄 가라오케 미리보기를 표시합니다. 활성 번역만, 로마자 표기만 또는 듀얼 모드를 따름</string>
+  <string name="morphe_music_lyrics_player_live_fetching">가사를 가져오는 중</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">곡이 시작되는 중</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">음악 시작 중</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">인트로</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">곧 시작됩니다</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">연주곡</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">간주</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">음악 휴지기</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">간주</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">가사 종료</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">가사 끝</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">연주곡 아웃트로</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">아웃트로</string>
   <string name="morphe_music_lyrics_mini_track_format_title">노래 제목/아티스트 형식</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">미니 플레이어와 MediaSession에서 가사와 함께 표시되는 트랙의 형식입니다. {t}는 노래 제목, {a}는 아티스트, {v}는 가사 소스에서 정보를 제공하는 경우 Acoustic과 같은 버전을 의미합니다. 두 개의 콜론 사이의 텍스트는 그 안에 있는 모든 변수가 값을 가지고 있을 때만 표시됩니다. 일반 콜론을 표시하려면 \\:를 입력하세요. 각 줄은 차례대로 표시되며, 가사가 바뀔 때마다 다음 줄로 넘어갑니다</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">가사 줄 형식</string>

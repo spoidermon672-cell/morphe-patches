@@ -119,9 +119,9 @@ Changes include:
 • As prateleiras de Shorts ainda podem mostrar os tempos de upload
 • Não funciona com o layout automotivo"</string>
   <string name="morphe_hide_video_thumbnail_title">Ocultar thumbnails dos vídeos</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Ocultar rótulos de vídeo</string>
-  <string name="morphe_hide_video_labels_summary">Oculta rótulos como \'Dublado automaticamente\' / \'Dublado\', \'Ganha comissão\', \'Em alta\', \'Pessoas também assistiram\', \'produto(s)\' e \'Você também pode gostar\'</string>
+  <string name="morphe_hide_video_labels_summary">Oculta rótulos como \"Dublado automaticamente\" / \"Dublado\", \"Ganha comissão\", \"Hype\", \"Novo\", \"As pessoas também assistiram\", \"produto(s)\" e \"Você também pode gostar\"</string>
   <string name="morphe_hide_view_count_title">Ocultar contagem de visualizações</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Limitações:
@@ -1418,6 +1418,9 @@ Layout automotivo
   <string name="morphe_change_start_page_entry_your_clips">Seus clipes</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Desativar retomada na inicialização</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Ativar rolagem no modo anônimo</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Mostra Shorts recomendados no modo anônimo, sem usar seu histórico de exibição</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Abrir Shorts com</string>
   <string name="morphe_shorts_player_type_shorts">Player dos Shorts</string>

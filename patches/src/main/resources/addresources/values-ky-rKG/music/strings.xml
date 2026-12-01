@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Аудио/видео которууну күйгүзүү</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Аудио трегинин версиясын жана расмий музыкалык видеону алмаштырып көрүңүз</string>
+  <string name="morphe_music_audio_video_switch_no_video">Бул ыр үчүн музыкалык клип табылган жок</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Бул музыкалык клип үчүн ыр табылган жок</string>
   <string name="morphe_music_auto_song_version_title">Ар дайым ырдын версиясын ойнотуу</string>
   <string name="morphe_music_auto_song_version_summary">Кезектеги расмий музыкалык клиптерди тиешелүү ыр менен алмаштырат. Тиркеменин «Музыкалык клиптерди ойнотпоо» жөндөөсү күйгүзүлгөн болушу керек. Такык дал келбеген тректер өзгөрүлбөй калат</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Rime Wordlist окуй турган тизмелерди белгилеңиз, �
   <string name="morphe_music_lyrics_mediasession_summary">Бү🔒ккөндөгү экранда, Android Auto жана Bluetooth-та учурдагы сапты көрсөтөт</string>
   <string name="morphe_music_lyrics_miniplayer_title">Миниплеердин сөздөрүн көрсөтүү</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Учурдагы сапты миниплеерде көрсөтөт, ал эми трек субтитрге жылдырылат</string>
+  <string name="morphe_music_lyrics_player_live_title">Тректин аталышынын астында түз эфирдеги тексттерди көрсөтүү</string>
+  <string name="morphe_music_lyrics_player_live_summary">Ырдын аталышы жана artistiнин астында синхрондолгон бир саптуу караоке алдын ала көрүнүшүн көрсөтөт. Жалгыз активдүү котормону, жалгыз романизацияны же эки режимдүүлүктү колдойт</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Тексттер алынууда</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Ыр башталууда</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Музыка башталууда</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Киришүү</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Жакында башталат</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Инструменталдык</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Инструменталдык тыным</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Музыкалык тыным</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Интерлюдия</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Сөздөр бүттү</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Сөздөрдүн аягы</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Инструменталдык финал</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Финал</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Ырдын аталышынын/аткаруучусунун форматы</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Миниплеерде жана MediaSession\'да ырдын тексти менен көрсөтүлүүчү тректин форматы. {t} — бул аталышы, {a} — аткаруучусу жана {v} — версиясы, мисалы, Acoustic, эгерде тексттин булагы аны берсе. Эки чекиттин ортосундагы текст андагы бардык өзгөрмөлөр мааниге ээ болгондо гана көрсөтүлөт; жөнөкөй чекит үчүн \\: деп жазыңыз. Ар бир сап кезеги менен көрсөтүлүп, текст өзгөргөндө кийинкисине өтөт</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Тексттин сабынын форматы</string>

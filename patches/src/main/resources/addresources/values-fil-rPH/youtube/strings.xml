@@ -119,9 +119,9 @@ Kasama sa mga pagbabago ang:
 • Maaari pa ring magpakita ng mga oras ng pag-upload ang mga Shorts shelf
 • Hindi gumagana sa automotive layout"</string>
   <string name="morphe_hide_video_thumbnail_title">Itago ang thumbnail ng video</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Itago ang mga label ng video</string>
-  <string name="morphe_hide_video_labels_summary">Itinatago ang mga label tulad ng \'Awtomatikong naka-dub\' / \'Naka-dub\', \'Kumikita ng komisyon\', \'Pinagkakaguluhan\', \'Mga napanood din\', \'produkto(s)\' at \'Maaaring magustuhan mo rin\'</string>
+  <string name="morphe_hide_video_labels_summary">Itinatago ang mga label tulad ng \'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'New\', \'People also watched\', \'product(s)\' at \'You might also like\'</string>
   <string name="morphe_hide_view_count_title">Itago ang bilang ng panonood</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Mga Limitasyon:
@@ -1419,6 +1419,9 @@ Automotive layout
   <string name="morphe_change_start_page_entry_your_clips">Mga clip mo</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">I-disable ang resuming sa startup</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">I-enable ang pag-scroll sa incognito</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Nagpapakita ng mga inirerekomendang Shorts habang naka-incognito, nang hindi ginagamit ang iyong watch history</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Buksan ang Shorts gamit ang</string>
   <string name="morphe_shorts_player_type_shorts">Shorts player</string>

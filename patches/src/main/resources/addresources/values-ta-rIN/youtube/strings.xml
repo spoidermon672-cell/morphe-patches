@@ -54,7 +54,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_upload_time_summary">"வரம்புகள்:
 • Shorts அடுக்குகள் இன்னும் பதிவேற்றிய நேரத்தைக் காட்டலாம்
 • வாகன வடிவமைப்புடன் வேலை செய்யாது"</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <string name="morphe_hide_video_labels_summary">\'Auto-dubbed\' / \'Dubbed\', \'Earns commission\', \'Hyped\', \'New\', \'People also watched\', \'product(s)\' மற்றும் \'You might also like\' போன்ற லேபிள்களை மறைக்கிறது</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"வரம்புகள்:
 • Shorts அடுக்குகள் இன்னும் பார்வைகளின் எண்ணிக்கையைக் காட்டலாம்
@@ -609,6 +610,9 @@ Settings-ஐ அணுக, General → Toolbar → Show Settings button மூ�
   <!-- layout.music.overrideYouTubeMusicButtonsPatch -->
   <!-- layout.startpage.changeStartPagePatch -->
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">இன்காக்னிட்டோவில் ஸ்க்ரோலிங்கை இயக்குங்கள்</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">உங்கள் வாட்ச் ஹிஸ்டரியைப் பயன்படுத்தாமல், இன்காக்னிட்டோவில் இருக்கும்போது பரிந்துரைக்கப்பட்ட Shorts-களைக் காண்பிக்கும்</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <!-- layout.shortsautoplay.shortsAutoplayPatch -->
   <string name="morphe_shorts_autoplay_flyout_button_title">Shorts மெனுவில் தானாகவே இயக்குதல்</string>

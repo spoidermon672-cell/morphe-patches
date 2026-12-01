@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Аудио/видео шилжүүлэгчийг идэвхжүүлэх</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Аудио трекий хувилбар болон албан ёсны хөгжмийн клипийг шилжүүлж үзэх</string>
+  <string name="morphe_music_audio_video_switch_no_video">Энэ дууны хөгжмийн бичлэг олдсонгүй</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Энэ хөгжмийн бичлэгт зориулсан дуу олдсонгүй</string>
   <string name="morphe_music_auto_song_version_title">Үргэлж дууны хувилбарыг тоглуулах</string>
   <string name="morphe_music_auto_song_version_summary">Дарааллын албан ёсны хөгжмийн бичлэгүүдийг тохирох дуугаар сольж солино. Үүний тулд апп-ын \'Хөгжмийн бичлэгүүдийг тоглуулахгүй\' гэсэн тохиргоо идэвхтэй байх шаардлагатай. Яг таарсан хувилбаргүй дуунууд өөрчлөгдөөгүй хэвээр үлдэнэ</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Rime-ийн үгсийн жагсаалтад уншуулах жагсаалт�
   <string name="morphe_music_lyrics_mediasession_summary">Түгжээтэй дэлгэц, Android Auto болон Bluetooth дээр одоогийн мөрийг харуулна</string>
   <string name="morphe_music_lyrics_miniplayer_title">Мини-тоглуулагчийн дууны үгийг харуулах</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Мини-плейер дээр одоогийн мөрийг харуулна, трек нь дэд гарчиг руу шилжинэ</string>
+  <string name="morphe_music_lyrics_player_live_title">Дууны нэрний доор шууд дууны үгийг харуулах</string>
+  <string name="morphe_music_lyrics_player_live_summary">Дууны нэр болон уран бүтээгчийн доор нэг мөр бүхий синхрончлогдсон караоке урьдчилан харагдлыг харуулна. Зөвхөн идэвхтэй орчуулга, зөвхөн романизаци эсвэл хос горимыг дагаж ажиллана</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Дууны үгийг татаж байна</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Дуу эхэлж байна</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Хөгжим эхэлж байна</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Эхлэл</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Удахгүй эхэлнэ</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Хөгжим</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Хөгжмийн завсар</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Хөгжмийн завсар</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Завсар</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Дууны үг дууслаа</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Дууны үгний төгсгөл</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Хөгжмийн төгсгөл</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Төгсгөл</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Дууны нэр/уран бүтээлчийн формат</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Мини-тоглуулагч болон MediaSession-д дууны үгтэй хамт харуулах трекийн формат. {t} нь гарчиг, {a} нь уран бүтээлч, {v} нь хувилбар (жишээ нь: Acoustic) юм. Хоёр цэгтэй хэсгийн текст нь доторх бүх хувьсагчид утгатай үед л харагдах бөгөөд энгийн цэг тавихын тулд \\: гэж бичнэ. Дууны үг өөрчлөгдөх бүрт мөр бүр дарааллын дагуу харагдана</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Дууны үгийн мөрийн формат</string>

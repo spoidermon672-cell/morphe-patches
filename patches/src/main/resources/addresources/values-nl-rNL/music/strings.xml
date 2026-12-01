@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Audio/video-omschakeling inschakelen</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Probeer over te schakelen tussen audiotrackversie en officiële muziekvideo</string>
+  <string name="morphe_music_audio_video_switch_no_video">Geen muziekvideo gevonden voor dit nummer</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Geen nummer gevonden voor deze muziekvideo</string>
   <string name="morphe_music_auto_song_version_title">Altijd de songversie afspelen</string>
   <string name="morphe_music_auto_song_version_summary">Vervangt officiële muziekvideo\'s in de wachtrij door het bijbehorende nummer. Vereist dat de app-instelling \'Muziekvideo\'s niet afspelen\' is ingeschakeld. Nummers zonder exacte match blijven ongewijzigd</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Vereiste cookies: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPISID
   <string name="morphe_music_lyrics_mediasession_summary">Toont de huidige regel op het vergrendelscherm, Android Auto en Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Toon miniplayer-songteksten</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Toont de huidige regel in de minispeler, waarbij het nummer naar de ondertiteling is verplaatst</string>
+  <string name="morphe_music_lyrics_player_live_title">Toon live songteksten onder de tracktitel</string>
+  <string name="morphe_music_lyrics_player_live_summary">Toont een gesynchroniseerde karaoke-preview van één regel onder de songtitel en artiest. Volgt alleen de actieve vertaling, alleen romanisatie of de dubbele modus</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Songteksten ophalen</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Nummer start op</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Muziek start</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Begint binnenkort</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentaal</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentaal intermezzo</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Muzikale pauze</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interlude</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Songtekst beëindigd</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Einde songtekst</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentale outro</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Formaat songtitel/artiest</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Formaat van het nummer dat samen met de songtekst wordt getoond in de miniplayer en MediaSession. {t} is de titel, {a} is de artiest en {v} is de versie, zoals Akoestisch, wanneer de bron van de songtekst deze biedt. Tekst tussen twee dubbele punten wordt alleen getoond wanneer elke variabele daarin een waarde heeft; gebruik \\: voor een gewone dubbele punt. Elke regel wordt op beurt getoond en verandert zodra de songtekst wijzigt</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Formaat songtekstregel</string>

@@ -119,9 +119,9 @@ Değişiklikler şunları içerir:
 • Shorts rafları yine de yüklenme zamanlarını gösterebilir
 • Otomotiv düzeniyle çalışmaz"</string>
   <string name="morphe_hide_video_thumbnail_title">Video ön izlemesini gizle</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Video etiketlerini gizle</string>
-  <string name="morphe_hide_video_labels_summary">\'Otomatik dublajlı\' / \'Dublajlı\', \'Komisyon kazanır\', \'Abartılı\', \'Bunları da izledi\', \'ürün(ler)\' ve \'Bunlar da ilginizi çekebilir\' gibi etiketleri gizler</string>
+  <string name="morphe_hide_video_labels_summary">\'Otomatik dublajlı\' / \'Dublajlı\', \'Komisyon kazanır\', \'Popüler\', \'Yeni\', \'Kişiler şunları da izledi\', \'ürün(ler)\' ve \'Şunları da beğenebilirsiniz\' gibi etiketleri gizler</string>
   <string name="morphe_hide_view_count_title">İzlenme sayısını gizle</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Sınırlamalar:
@@ -1419,6 +1419,9 @@ Otomotiv düzeni
   <string name="morphe_change_start_page_entry_your_clips">Klipleriniz</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Başlangıçta devam etmeyi devre dışı bırak</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Gizli modda kaydırmayı etkinleştir</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Gizli moddayken, izleme geçmişinizi kullanmadan önerilen Shorts videolarını gösterir</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shorts\'u şununla aç</string>
   <string name="morphe_shorts_player_type_shorts">Shorts oynatıcı</string>

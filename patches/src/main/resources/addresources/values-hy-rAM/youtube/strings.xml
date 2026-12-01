@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Shorts-ի դարակները կարող են դեռ ցուցադրել վերբեռնման ժամանակը
 • Չի աշխատում ավտոմոբիլային դասավորության հետ"</string>
   <string name="morphe_hide_video_thumbnail_title">Թաքցնել տեսանյութի նկարը</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Թաքցնել տեսանյութերի պիտակները</string>
-  <string name="morphe_hide_video_labels_summary">Թաքցնում է այնպիսի պիտակներ, ինչպիսիք են՝ «Ավտոմատ թարգմանված» / «Թարգմանված», «Ստանում է միջնորդավճար», «Հայտարգություն», «Մարդիկ դիտել են նաև», «ապրանք(ներ)» և «Ձեզ դուր կարող է գալ»</string>
+  <string name="morphe_hide_video_labels_summary">Թաքցնում է այնպիսի պիտակներ, ինչպիսիք են՝ \"Ավտոմատ կրկնօրինակված\" / \"Կրկնօրինակված\", \"Վարձակատվորվում է\", \"Հայտարագովազված\", \"Նոր\", \"Մարդիկ նաև դիտել են\", \"ապրանք(ներ)\" և \"Ձեզ դուր կարող է գալ նաև\"</string>
   <string name="morphe_hide_view_count_title">Թաքցնել դիտումների քանակը</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Սահմանափակումներ.
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">Ձեր հատվածները</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Անջատել միացման ժամանակ շարունակումը</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Միացնել թերթումը գաղտնի ռեժիմում</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Ցուցադրում է առաջարկվող Shorts-երը գաղտնի ռեժիմում՝ առանց ձեր դիտումների պատմությունը օգտագործելու</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Բացել Shorts-ը հետևյալով՝</string>
   <string name="morphe_shorts_player_type_shorts">Shorts-ի նվագիչ</string>

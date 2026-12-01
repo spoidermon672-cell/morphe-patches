@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Habilita el commutador d\'àudio/vídeo</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Intenta canviar entre la versió de la pista d\'àudio i el vídeo musical oficial</string>
+  <string name="morphe_music_audio_video_switch_no_video">No s\'ha trobat cap vídeo musical per a aquesta cançó</string>
+  <string name="morphe_music_audio_video_switch_no_audio">No s\'ha trobat cap cançó per a aquest vídeo musical</string>
   <string name="morphe_music_auto_song_version_title">Reproduir sempre la versió de la cançó</string>
   <string name="morphe_music_auto_song_version_summary">Substitueix els vídeos musicals oficials a la cua per la cançó corresponent. Requereix que l\'ajust de l\'app \'No reproduir vídeos musicals\' estigui activat. Les cançons sense una coincidència exacta es deixen sense canvis</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Cookies requerides: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPIS
   <string name="morphe_music_lyrics_mediasession_summary">Mostra la línia actual a la pantalla de bloqueig, Android Auto i Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Mostrar lletres al miniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Mostra la línia actual al reproductor minimitzat, amb la pista moguda al subtítol</string>
+  <string name="morphe_music_lyrics_player_live_title">Mostra les lletres en directe sota el títol de la cançó</string>
+  <string name="morphe_music_lyrics_player_live_summary">Mostra una vista prèvia de karaoke sincronitzada d\'una sola línia sota el títol de la cançó i l\'artista. Segueix només la traducció activa, només la romanització o el mode dual</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Obtint les lletres</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">La cançó està començant</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Iniciant la música</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Introducció</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Comença aviat</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Pausa instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Pausa musical</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interludi</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Lletres finalitzades</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Fi de la lletra</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Outro instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Final</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format del títol de la cançó/artista</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Format de la pista que es mostra amb la lletra al miniplayer i a la MediaSession. {t} és el títol, {a} és l\'artista i {v} és la versió, com ara Acústic, quan la font de la lletra en proporcioni una. El text entre dos punts només es mostra quan cada variable a l\'interior té un valor; escriu \\: per a dos punts simples. Cada línia es mostra per torns, avançant sempre que la lletra canviï</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format de la línia de la lletra</string>

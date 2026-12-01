@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">I-enable ang audio/video switch</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Subukang lumipat sa Audio Track Version at Official Music Video</string>
+  <string name="morphe_music_audio_video_switch_no_video">Walang nahanap na music video para sa kantang ito</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Walang nahanap na kanta para sa music video na ito</string>
   <string name="morphe_music_auto_song_version_title">Laging i-play ang bersyon ng kanta</string>
   <string name="morphe_music_auto_song_version_summary">Pinapalitan ang mga opisyal na music video sa queue ng tugmang kanta. Kinakailangan na naka-on ang app setting na \'Huwag i-play ang mga music video\'. Ang mga track na walang eksaktong tugma ay mananatiling hindi mababago</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -764,6 +766,21 @@ Mga kinakailangang cookie: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure
   <string name="morphe_music_lyrics_mediasession_summary">Ipinapakita ang kasalukuyang linya sa lock screen, Android Auto at Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Ipakita ang Lyrics sa Miniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Ipinapakita ang kasalukuyang linya sa miniplayer, at ang track ay nasa subtitle</string>
+  <string name="morphe_music_lyrics_player_live_title">Ipakita ang live lyrics sa ibaba ng pamagat ng track</string>
+  <string name="morphe_music_lyrics_player_live_summary">Nagpapakita ng synced single-line karaoke preview sa ibaba ng pamagat ng kanta at artist. Sumusunod sa active translation lamang, romanization lamang, o dual mode</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Kinukuha ang lyrics</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Magsisimula na ang kanta</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Nagsisimula ang musika</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Magsisimula na agad</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumental</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumental break</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Music break</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interlude</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Tapos na ang lyrics</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Wakas ng lyrics</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumental outro</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format ng pamagat ng kanta/artist</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Format ng track na ipinapakita kasama ang lyrics sa miniplayer at MediaSession. Ang {t} ay ang pamagat, ang {a} ay ang artist at ang {v} ay ang bersyon, gaya ng Acoustic, kapag nagbigay nito ang source ng lyrics. Ang text sa pagitan ng dalawang colon ay ipinapakita lamang kapag ang bawat variable sa loob nito ay may value; isulat ang \\: para sa isang plain na colon. Ang bawat linya ay ipinapakita nang sunod-sunod, at lilipat kapag nagbago ang lyric</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format ng linya ng lyric</string>

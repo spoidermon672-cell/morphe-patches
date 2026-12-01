@@ -119,9 +119,9 @@ Guherînên ku tê de hene:
 • Refên Shorts dibe ku hîn jî dema barkirinê nîşan bidin
 • Li ser layouta otomobîlê naxebite"</string>
   <string name="morphe_hide_video_thumbnail_title">Thumbnaila vîdyoyê veşêre</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Labelên vîdyoyê veşêre</string>
-  <string name="morphe_hide_video_labels_summary">Labelên wekî \'Bi şêweya otomatîk hatî dublekirin\' / \'Hatî dublekirin\', \'Komîsyon qezenc dike\', \'Hype\' kirî, \'Mirovên din jî temaşe kirin\', \'berhem(ên)\' û \'Dibe ku tu jê hez bikî\' veşêre</string>
+  <string name="morphe_hide_video_labels_summary">Nîşanên wekî \'Bi otomatîk duble kirî\' / \'Duble kirî\', \'Komîsyona qezenc dike\', \'Hyped\', \'Nû\', \'Mirovên din jî temaşe kirin\', \'berhem(an)\' û \'Dibe ku tu jipelebikeyî\' vedişêre</string>
   <string name="morphe_hide_view_count_title">Hejmara dîtinên veşêre</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Sînorkirin:
@@ -1419,6 +1419,9 @@ Layouta otomotîvê
   <string name="morphe_change_start_page_entry_your_clips">Klîpên te</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Berdewamkirina destpêkê ya Shorts neçalak bike</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Scollîna di moda incognito de aktive bike</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Shortsên pêşniyarkirî di moda incognito de nîşan dide, bêyî ku dîroka temaşêkirina we bikar bîne</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Shorts vekin bi</string>
   <string name="morphe_shorts_player_type_shorts">Lîstikvana Shorts</string>

@@ -119,9 +119,9 @@ Veranderinge sluit in:
 • Shorts-plankies kan steeds oplaaitye wys
 • Werk nie met outomobiel-uitleg nie"</string>
   <string name="morphe_hide_video_thumbnail_title">Versteek video-duimnael</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Versteek video-etikette</string>
-  <string name="morphe_hide_video_labels_summary">Versteek etikette soos \'Outomaties nagesynchroniseer\' / \'Nagesynchroniseer\', \'Verdien kommissie\', \'Gewild\', \'Mense het ook gekyk\', \'produk(te)\' en \'Jy mag ook hiervan hou\'</string>
+  <string name="morphe_hide_video_labels_summary">Versteek etikette soos \'Auto-gedub\', \'Gedub\', \'Verdien kommissie\', \'Gehype\', \'Nuut\', \'Mense het ook gekyk\', \'produk(te)\' en \'Jy hou dalk ook van\'</string>
   <string name="morphe_hide_view_count_title">Verberg bekykingsaantal</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Beperkings:
@@ -1419,6 +1419,9 @@ Automotive-uitleg
   <string name="morphe_change_start_page_entry_your_clips">Jou knippe</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Deaktiveer hervatting wanneer die program begin</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Aktiveer blaai in inkognito</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Wys aanbevole Shorts terwyl inkognito, sonder om jou kykgeskiedenis te gebruik</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Open Shorts met</string>
   <string name="morphe_shorts_player_type_shorts">Shorts speler</string>

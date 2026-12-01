@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Aktiveer oudio/video-skakelaar</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Probeer om tussen die oudiosnitweergawe en die amptelike musiekvideo te wissel</string>
+  <string name="morphe_music_audio_video_switch_no_video">Geen musiekvideo gevind vir hierdie liedjie nie</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Geen liedjie gevind vir hierdie musiekvideo nie</string>
   <string name="morphe_music_auto_song_version_title">Speel altyd die liedjie-weergawe</string>
   <string name="morphe_music_auto_song_version_summary">Vervang amptelike musiekvideo\'s in die touery met die ooreenstemmende liedjie. Vereis dat die app-instelling \'Moenie musiekvideo\'s speel nie\' aan is. Snystukkies sonder \'n presiese ooreenkoms bly onveranderd</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Vereiste koekies: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPISID
   <string name="morphe_music_lyrics_mediasession_summary">Wys die huidige reël op die sluitskerm, Android Auto en Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Wys lirieke in miniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Wys die huidige lyn in die minispeler, met die snit na die onderskrif verskuif</string>
+  <string name="morphe_music_lyrics_player_live_title">Wys regstreekse lirieke onder snittitel</string>
+  <string name="morphe_music_lyrics_player_live_summary">Wys \'n gesinkroniseerde enkellyn-karaoke-voorskou onder die liedtitel en kunstenaar. Volg slegs aktiewe vertaling, slegs romanisasie, of dubbelmodus</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Haal lirieke op</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Lied begin</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Musiek begin</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Inleiding</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Begin binnekort</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentaal</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentale breuk</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Musiekbreuk</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Tussenspel</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Lirieke geëindig</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Einde van lirieke</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentele outro</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Slot</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Liedtitel/kunstenaar-formaat</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Formaat van die snit wat saam met die lirieke in die geminimaliseerde speler en MediaSession getoon word. {t} is die titel, {a} is die kunstenaar en {v} is die weergawe, soos Akoesties, wanneer die liriekebron een verskaf. Teks tussen twee dubbelpunte word slegs getoon wanneer elke veranderlike daarin \'n waarde het; skryf \\: vir \'n gewone dubbelpunt. Elke lyn word beurtelings getoon en beweeg aan wanneer die lirieke verander</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Lirieke-lynformaat</string>

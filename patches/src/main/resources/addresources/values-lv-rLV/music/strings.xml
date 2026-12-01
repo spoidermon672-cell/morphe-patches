@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Iespējot audio/video pārslēgumu</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Mēģiniet pārslēgties starp audio celiņa versiju un oficiālo mūzikas video</string>
+  <string name="morphe_music_audio_video_switch_no_video">Šai dziesmai nav atrasts mūzikas klipa</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Šim mūzikas klipam nav atrasta dziesma</string>
   <string name="morphe_music_auto_song_version_title">Vienmēr atskaņot dziesmas versiju</string>
   <string name="morphe_music_auto_song_version_summary">Aizstāj oficiālos mūzikas video rindā ar atbilstošo dziesmu. aprasa: lietotnes iestatījumam \"Neatskaņot mūzikas video\" ir jābūt ieslēgtam. Dziesmas bez precīza atbilstošuma paliek nemainītas</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Obligātie sīkfaili: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAP
   <string name="morphe_music_lyrics_mediasession_summary">Rāda pašreizējo rindu bloķētā ekrānā, Android Auto un Bluetooth režīmā</string>
   <string name="morphe_music_lyrics_miniplayer_title">Rādīt dziesmu tekstus miniatskaņotājā</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Rāda pašreizējo rindu minimālais spēlētājā, pārvietojot izpildījumu uz apakštitru sadaļu</string>
+  <string name="morphe_music_lyrics_player_live_title">Rādīt tiešraides dziesmu tekstus zem trekā nosaukuma</string>
+  <string name="morphe_music_lyrics_player_live_summary">Rāda sinhronizētu vienas rindas karaoke prizksubseteq zem dziesmas nosaukuma un izpildītāja. Seko tikai aktīvajam tulkojumam, tikai romanizācijai vai dualajam režīmam</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Tiek meklēts dziesmas teksts</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Dziesma sākas</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Mūzika sākas</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Ievads</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Drīz sāksies</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentāls</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentālā pauze</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Mūzikālā pauze</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interlūdija</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Dziesmas teksts beidzās</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Dziesmas teksta beigas</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentāla noslēguma daļa</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Noslēgums</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Dziesmas nosaukuma/izpildītāja formāts</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Treka formāts, kas tiek rādīts kopā ar tekstu miniatūrajā spēlētājā un MediaSession. {t} ir nosaukums, {a} ir izpildītājs un {v} ir versija, piemēram, Acoustic, ja teksta avots to nodrošina. Teksts starp divām kolu zīmēm tiek rādīts tikai tad, ja katram mainīgajam tajā ir vērtība; rakstiet \\:, lai ievietotu parastu kolu zīmi. Katra rinda tiek rādīta pēc kārtas, mainoties dziesmas tekstam</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Teksta rindas formāts</string>

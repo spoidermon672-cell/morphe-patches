@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">অডিও/ভিডিও সুইচ সক্ষম করুন</string>
   <string name="morphe_music_enable_audio_video_switch_summary">অডিও ট্র্যাক সংস্করণ এবং অফিসিয়াল মিউজিক ভিডিও স্যুইচ করার চেষ্টা করুন</string>
+  <string name="morphe_music_audio_video_switch_no_video">এই গানটির জন্য কোনো মিউজিক ভিডিও পাওয়া যায়নি</string>
+  <string name="morphe_music_audio_video_switch_no_audio">এই মিউজিক ভিডিওটির জন্য কোনো গান পাওয়া যায়নি</string>
   <string name="morphe_music_auto_song_version_title">সবসময় গানের সংস্করণটি চালান</string>
   <string name="morphe_music_auto_song_version_summary">কিউ-তে থাকা অফিসিয়াল মিউজিক ভিডিওগুলিকে মিল থাকা গান দিয়ে প্রতিস্থাপন করে। এর জন্য অ্যাপ সেটিংসে \'মিউজিক ভিডিও চালাবেন না\' অপশনটি চালু থাকা প্রয়োজন। সঠিক মিল নেই এমন ট্র্যাকগুলো অপরিবর্তিত থাকে</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">লক স্ক্রিন, অ্যান্ড্রয়েড অটো এবং ব্লুটুথে বর্তমান লাইনটি দেখায়</string>
   <string name="morphe_music_lyrics_miniplayer_title">মিনিপ্লেয়ার লিরিক্স দেখান</string>
   <string name="morphe_music_lyrics_miniplayer_summary">মিনিপ্লেয়ারে চলমান লিরিক্স দেখায়, ট্র্যাকটি সাবটাইটেলে সরানো হয়</string>
+  <string name="morphe_music_lyrics_player_live_title">ট্র্যাক টাইটেলের নিচে লাইভ লিরিক্স দেখান</string>
+  <string name="morphe_music_lyrics_player_live_summary">গান এবং শিল্পীর নামের নিচে একটি সিঙ্কড একক-লাইনের কারাওকে প্রিভিউ দেখায়। এটি শুধুমাত্র সক্রিয় অনুবাদ, শুধুমাত্র রোমানাইজেশন, অথবা ডুয়াল মোড অনুসরণ করে</string>
+  <string name="morphe_music_lyrics_player_live_fetching">লিরিক্স আনা হচ্ছে</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">গান শুরু হচ্ছে</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">গান শুরু হচ্ছে</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">ভূমিকা</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">শীঘ্রই শুরু হবে</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">ইনস্ট্রুমেন্টাল</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">ইনস্ট্রুমেন্টাল বিরতি</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">মিউজিক বিরতি</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">ইন্টারলিউড</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">লিরিক্স শেষ হয়েছে</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">লিরিক্সের সমাপ্তি</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">ইনস্ট্রুমেন্টাল আউটরো</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">আউটরো</string>
   <string name="morphe_music_lyrics_mini_track_format_title">গানের শিরোনাম/শিল্পী ফরম্যাট</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">মিনিপ্লেয়ার এবং MediaSession-এ লিরিক্সের সাথে দেখানো ট্র্যাকের ফরম্যাট। {t} হলো শিরোনাম, {a} হলো শিল্পী এবং {v} হলো ভার্সন, যেমন Acoustic, যখন লিরিক্স সোর্স এটি প্রদান করে। দুটি কোলনের মধ্যবর্তী টেক্সট শুধুমাত্র তখনই দেখানো হয় যখন এর ভিতরের প্রতিটি ভেরিয়েবলের মান থাকে; সাধারণ কোলনের জন্য \\: লিখুন। প্রতিটি লাইন পর্যায়ক্রমে দেখানো হয়, লিরিক্স পরিবর্তনের সাথে সাথে পরবর্তী লাইনে চলে যায়</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">লিরিক্স লাইনের ফরম্যাট</string>

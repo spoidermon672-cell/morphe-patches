@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Omogući prebacivanje audio/video</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Pokušaj prebacivanja između audio verzije pjesme i službenog muzičkog videa</string>
+  <string name="morphe_music_audio_video_switch_no_video">Nije pronađen muzički video za ovu pjesmu</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Nije pronađena pjesma za ovaj muzički video</string>
   <string name="morphe_music_auto_song_version_title">Uvijek pusti verziju pjesme</string>
   <string name="morphe_music_auto_song_version_summary">Zamjenjuje zvanične muzičke spotove u redu čeka-njem odgovarajućom pjesmom. Zahtijeva da postavka aplikacije \'Ne pusti muzičke spotove\' bude uključena. Trake bez tačnog poklapanja ostaju nepromijenjene</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Potrebni kolačići: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPI
   <string name="morphe_music_lyrics_mediasession_summary">Prikazuje trenutni red na zaključanom ekranu, Android Auto-u i Bluetooth-u</string>
   <string name="morphe_music_lyrics_miniplayer_title">Prikaži tekstove u miniplayeru</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Prikazuje trenutni red u miniplejeru, pri čemu je pjesma pomjerena u podnaslov</string>
+  <string name="morphe_music_lyrics_player_live_title">Prikaži tekst uživo ispod naslova trake</string>
+  <string name="morphe_music_lyrics_player_live_summary">Prikazuje sinkronizirani jednokredni karaoke pregled ispod naslova pjesme i izvođača. Prati samo aktivni prevod, samo romanizaciju ili dualni način rada</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Preuzimanje teksta</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Pjesma počinje</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Muzika počinje</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Uvod</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Uskoro počinje</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentalna</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentalna pauza</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Muzička pauza</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interludij</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Tekst je završen</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Kraj teksta</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentalni outro</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Format naslova pjesme/izvođača</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Format pjesme koja se prikazuje uz tekst pjesme u Miniplayeru i MediaSession-u. {t} je naslov, {a} je izvođač i {v} je verzija, kao što je Acoustic, kada izvor teksta pjesme to pruža. Tekst između dvije dvotačke prikazuje se samo kada svaka varijabla unutar nje ima vrijednost; napišite \\: za običnu dvotačku. Svaka linija se prikazuje redom, prelazeći na sljedeću kad god se promijeni tekst pjesme</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Format linije teksta pjesme</string>

@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">הפעל החלפת אודיו/וידאו</string>
   <string name="morphe_music_enable_audio_video_switch_summary">נסה להחליף בין גרסת רצועת האודיו לבין הקליפ המוזיקלי הרשמי</string>
+  <string name="morphe_music_audio_video_switch_no_video">לא נמצא וידאו קליפ לשיר זה</string>
+  <string name="morphe_music_audio_video_switch_no_audio">לא נמצא שיר לווידאו קליפ זה</string>
   <string name="morphe_music_auto_song_version_title">נגן תמיד את גרסת השיר.</string>
   <string name="morphe_music_auto_song_version_summary">מחליף סרטוני מוזיקה רשמיים בתור בשיר התואם. דורש שהגדרת האפליקציה \'אל תנגן סרטוני מוזיקה\' תהיה מופעלת. רצועות ללא התאמה מדויקת נשארות ללא שינוי.</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">מציג את השורה הנוכחית במסך הנעילה, ב-Android Auto ובבלוטות\'</string>
   <string name="morphe_music_lyrics_miniplayer_title">הצג מילות שיר במיני-נגן</string>
   <string name="morphe_music_lyrics_miniplayer_summary">מציג את השורה הנוכחית במיני-נגן, עם הרצועה שהועברה לכותרת משנה</string>
+  <string name="morphe_music_lyrics_player_live_title">הצג מילות שיר בשידור חי מתחת לכותרת הרצועה</string>
+  <string name="morphe_music_lyrics_player_live_summary">מציג תצוגה מקדימה של קריוקי מסונכרן בשורה אחת מתחת לשם השיר והאמן. עוקב אחר תרגום פעיל בלבד, רומנזציה בלבד או מצב כפול</string>
+  <string name="morphe_music_lyrics_player_live_fetching">שליפת מילות השיר</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">השיר מתחיל</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">המוזיקה מתחילה</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">פתיח</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">מתחיל בקרוב</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">אינסטרומנטלי</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">קטע אינסטרומנטלי</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">הפסקת מוזיקה</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">קטע ביניים</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">המילים הסתיימו</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">סוף המילים</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">סיום אינסטרומנטלי</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">סיום</string>
   <string name="morphe_music_lyrics_mini_track_format_title">פורמט כותרת שיר/אמן</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">פורמט הרצועה המוצגת עם המילים בנגן הממוזער וב-MediaSession. {t} הוא הכותרת, {a} הוא האמן ו-{v} היא הגרסה, כגון אקוסטי, כאשר מקור המילים מספק כזו. טקסט בין שני נקודתיים יוצג רק כאשר לכל משתנה בתוכו יש ערך; כתוב \\: עבור נקודתיים רגילות. כל שורה מוצגת בתורה, ועוברת לשורה הבאה בכל פעם שהמילים משתנות</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">פורמט שורת מילים</string>

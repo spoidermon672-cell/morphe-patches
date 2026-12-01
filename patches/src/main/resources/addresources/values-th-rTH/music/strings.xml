@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">เปิดใช้งานการสลับเสียง/วิดีโอ</string>
   <string name="morphe_music_enable_audio_video_switch_summary">ลองสลับเวอร์ชันแทร็กเสียงและมิวสิกวิดีโออย่างเป็นทางการ</string>
+  <string name="morphe_music_audio_video_switch_no_video">ไม่พบมิวสิกวิดีโอสำหรับเพลงนี้</string>
+  <string name="morphe_music_audio_video_switch_no_audio">ไม่พบเพลงสำหรับมิวสิกวิดีโอนี้</string>
   <string name="morphe_music_auto_song_version_title">เล่นเวอร์ชันเพลงเสมอ</string>
   <string name="morphe_music_auto_song_version_summary">แทนที่มิวสิกวิดีโออย่างเป็นทางการในคิวด้วยเพลงที่ตรงกัน จำเป็นต้องเปิดการตั้งค่าแอป \'ไม่เล่นมิวสิกวิดีโอ\' เพลงที่ไม่มีคู่ที่ตรงกันเป๊ะจะไม่มีการเปลี่ยนแปลง</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">แสดงบรรทัดปัจจุบันบนหน้าจอล็อก, Android Auto และ Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">แสดงเนื้อเพลงในมินิเพลเยอร์</string>
   <string name="morphe_music_lyrics_miniplayer_summary">แสดงบรรทัดปัจจุบันในมินิเพลเยอร์ โดยย้ายแทร็กไปยังส่วนบรรยาย</string>
+  <string name="morphe_music_lyrics_player_live_title">แสดงเนื้อเพลงแบบเรียลไทม์ใต้ชื่อแทร็ก</string>
+  <string name="morphe_music_lyrics_player_live_summary">แสดงตัวอย่างคาราโอเกะบรรทัดเดียวที่ซิงค์แล้วใต้ชื่อเพลงและศิลปิน โดยเลือกได้ว่าจะเป็นการแปลที่ใช้งานอยู่เท่านั้น การถอดเสียงเท่านั้น หรือโหมดคู่</string>
+  <string name="morphe_music_lyrics_player_live_fetching">กำลังดึงเนื้อเพลง</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">เพลงกำลังจะเริ่ม</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">เพลงกำลังเริ่ม</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">อินโทร</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">กำลังจะเริ่มเร็วๆ นี้</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">ดนตรีบรรเลง</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">ช่วงพักดนตรีบรรเลง</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">ช่วงพักดนตรี</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">อินเตอร์ลูด</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">เนื้อเพลงสิ้นสุดแล้ว</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">จบเนื้อเพลง</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">ท่อนจบแบบบรรเลง</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">ท่อนจบ</string>
   <string name="morphe_music_lyrics_mini_track_format_title">รูปแบบชื่อเพลง/ศิลปิน</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">รูปแบบของแทร็กที่แสดงพร้อมกับเนื้อเพลงใน Miniplayer และ MediaSession โดย {t} คือชื่อเพลง, {a} คือศิลปิน และ {v} คือเวอร์ชัน เช่น Acoustic เมื่อแหล่งที่มาของเนื้อเพลงมีระบุไว้ ข้อความที่อยู่ระหว่างเครื่องหมายโคลอนสองตัวจะแสดงก็ต่อเมื่อตัวแปรทุกตัวภายในนั้นมีค่า ให้ใช้ \\: สำหรับเครื่องหมายโคลอนทั่วไป แต่ละบรรทัดจะแสดงผลสลับกันไปเมื่อเนื้อเพลงเปลี่ยน</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">รูปแบบบรรทัดเนื้อเพลง</string>

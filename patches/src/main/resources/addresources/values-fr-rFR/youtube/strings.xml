@@ -119,9 +119,9 @@ Les changements incluent :
 • Les étagères Shorts peuvent toujours afficher les dates de mise en ligne
 • Ne fonctionne pas avec la mise en page pour automobile"</string>
   <string name="morphe_hide_video_thumbnail_title">Masquer la miniature de la vidéo</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">Masquer les libellés des vidéos</string>
-  <string name="morphe_hide_video_labels_summary">Masque les libellés tels que \'Doublée automatiquement\' / \'Doublée\', \'Gagne une commission\', \'Boostée\', \'Les gens ont également regardé\', \'produit(s)\' et \'Vous aimerez peut-être aussi\'</string>
+  <string name="morphe_hide_video_labels_summary">Masque les libellés tels que \'Doublée automatiquement\' / \'Doublée\', \'Toucher une commission\', \'Boostée\', \'Nouveau\', \'Les gens ont également regardé\', \'produit(s)\' et \'Vous aimerez peut-être aussi\'</string>
   <string name="morphe_hide_view_count_title">Masquer le nombre de vues</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"Limitations :
@@ -1420,6 +1420,9 @@ Mise en page pour automobile
   <string name="morphe_change_start_page_entry_your_clips">Vos clips</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">Désactiver la reprise au démarrage</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">Activer le défilement en mode navigation privée</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">Affiche des Shorts recommandés en mode navigation privée, sans utiliser votre historique de visionnage</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">Ouvrir les Shorts avec</string>
   <string name="morphe_shorts_player_type_shorts">Le lecteur Shorts</string>
@@ -1752,7 +1755,7 @@ Les vidéos sont recherchées à l'aide d'un court préfixe de l'identifiant vid
   <string name="morphe_shorts_playback_speed_flyout_title">Vitesse de lecture · %s</string>
   <string name="morphe_remember_playback_speed_toast">Vitesse de lecture par défaut définie sur : %s</string>
   <string name="morphe_disable_playback_speed_music_title">Utiliser la vitesse normale pour la musique</string>
-  <string name="morphe_disable_playback_speed_music_summary">Toujours lire les clips musicaux à une vitesse de 1,0×</string>
+  <string name="morphe_disable_playback_speed_music_summary">Toujours lire les clips vidéo à une vitesse de 1,0×</string>
   <string name="morphe_playback_speed_channel_whitelist_title">Liste blanche de vitesse des chaînes</string>
   <string name="morphe_playback_speed_channel_whitelist_summary">Les vidéos des chaînes de la liste blanche sont toujours lues à une vitesse de 1,0x</string>
   <string name="morphe_playback_speed_channel_whitelist_flyout_add">Ajouter la chaîne à la liste blanche de vitesse</string>

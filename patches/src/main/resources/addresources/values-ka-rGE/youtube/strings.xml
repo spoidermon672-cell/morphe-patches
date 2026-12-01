@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • Shorts-ის თაროებზე შესაძლოა კვლავ ჩანდეს ატვირთვის დრო
 • არ მუშაობს ავტომობილის განლაგებასთან"</string>
   <string name="morphe_hide_video_thumbnail_title">ვიდეოს მინიატურის დამალვა</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">ვიდეო სტიკერების დამალვა</string>
-  <string name="morphe_hide_video_labels_summary">მალავს ისეთ სტიკერებს, როგორიცაა „ავტომატურად დუბლირებული“ / „დუბლირებული“, „აღიქვამს საკომისიოს“, „ჰაიპირებული“, „ხალხმა ასევე უყურა“, „პროდუქტი(ები)“ და „შესაძლოა ასევე მოგეწონოთ“</string>
+  <string name="morphe_hide_video_labels_summary">მალავს ისეთ ეტიკეტებს, როგორიცაა \"ავტომატურად დუბლირებული\" / \"დუბლირებული\", \"იმსახურებს საკომისიოს\", \"ჰაიპირებული\", \"ახალი\", \"ხალხს ასევე უყურებია\", \"პროდუქტი(ები)\" და \"შესაძლოა ასევე მოგეწონოთ\"</string>
   <string name="morphe_hide_view_count_title">ნახვების რაოდენობის დამალვა</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"შეზღუდვები:
@@ -1419,6 +1419,9 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_your_clips">თქვენი კლიპები</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">გათიშეთ გაგრძელება გაშვებისას</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">ჩართეთ სქროლვა ინკოგნიტო რეჟიმში</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">ინკოგნიტო რეჟიმის დროს აჩვენებს რეკომენდირებულ Shorts-ებს თქვენი ნახვების ისტორიის გამოყენების გარეშე</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">გახსენით Shorts ამ პლეერით</string>
   <string name="morphe_shorts_player_type_shorts">Shorts-ის პლეერი</string>

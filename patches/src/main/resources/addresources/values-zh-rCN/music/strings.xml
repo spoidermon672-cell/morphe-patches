@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">启用音频/视频切换</string>
   <string name="morphe_music_enable_audio_video_switch_summary">尝试切换音轨版本和官方音乐视频</string>
+  <string name="morphe_music_audio_video_switch_no_video">未找到该歌曲的音乐视频</string>
+  <string name="morphe_music_audio_video_switch_no_audio">未找到该音乐视频的歌曲</string>
   <string name="morphe_music_auto_song_version_title">始终播放歌曲版本</string>
   <string name="morphe_music_auto_song_version_summary">将队列中的官方音乐视频替换为匹配的歌曲。需要开启应用设置中的“不播放音乐视频”。没有精确匹配的曲目将保持不变</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">在锁屏、Android Auto 和蓝牙上显示当前行</string>
   <string name="morphe_music_lyrics_miniplayer_title">显示迷你播放器歌词</string>
   <string name="morphe_music_lyrics_miniplayer_summary">在小播放器中显示当前行，并将曲目移至字幕</string>
+  <string name="morphe_music_lyrics_player_live_title">在曲目标题下方显示实时歌词</string>
+  <string name="morphe_music_lyrics_player_live_summary">在歌曲标题和艺术家下方显示同步的单行卡拉OK预览。仅跟随活动翻译、仅罗马字或双语模式</string>
+  <string name="morphe_music_lyrics_player_live_fetching">正在获取歌词</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">歌曲即将开始</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">音乐开始</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">前奏</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">即将开始</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">纯音乐</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">间奏</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">音乐间歇</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">间奏</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">歌词结束</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">歌词末尾</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">器乐尾奏</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">尾奏</string>
   <string name="morphe_music_lyrics_mini_track_format_title">歌曲标题/艺术家格式</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">在迷你播放器和 MediaSession 中与歌词一起显示的曲目格式。{t} 是标题，{a} 是艺术家，{v} 是版本（例如 Acoustic），当歌词源提供时显示。两个冒号之间的文本仅在其中所有变量都有值时显示；若要显示普通冒号，请写入 \\:。每行依次显示，并在歌词更改时切换</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">歌词行格式</string>

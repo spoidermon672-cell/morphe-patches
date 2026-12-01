@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Gaitu audio/bideo aldauntza</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Saiatu Audio Track bertsioa eta Musikako Bideo Ofiziala aldatzen</string>
+  <string name="morphe_music_audio_video_switch_no_video">Ez da musika bideoik aurkitu abestu honentzat remercie</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Ez da abesturik aurkitu musika bideo honek</string>
   <string name="morphe_music_auto_song_version_title">Joko beti abestu abestuaren bertsioa</string>
   <string name="morphe_music_auto_song_version_summary">Kuean dauden musika bideo ofizialak dagokion abestuarekin ordezkatzen ditu. \'Ez jo musika bideoak\' aplikazioziozioa aktibatuta izan behar du. Zirrarik ez duten pistak aldatu gabe geratzen dira</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Beharrezko cookie-ak: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAP
   <string name="morphe_music_lyrics_mediasession_summary">Lock screen-ean, Android Auto-n eta Bluetooth-en gaur egungo lerroa erakusten du</string>
   <string name="morphe_music_lyrics_miniplayer_title">Erakutsi miniplayer-eko letrak</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Egungo lerroa miniplayer-en erakusten du, pista subtituluan mugituta</string>
+  <string name="morphe_music_lyrics_player_live_title">Erakutsi letra zuzenak track izenaren azpian</string>
+  <string name="morphe_music_lyrics_player_live_summary">Abestu izenaren eta artistaren azpian karaoke aurbekuski sinkronizatua eta bakaldi bat erakutsi. Itzulpen aktiboa soilik, romanizazioa soilik edo modu bikoitzari jarraitzen dio</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Letrak eskuratzen</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Abestua hasten ari da</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Musika hasten da</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Sarrera</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Laster hasiko da</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentala</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentalaren atsedena</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Musika atsedena</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interludioa</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Letrak amaitu dira</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Letren amaiera</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentaleko amaiera</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Amaiera</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Abestiaren izenburuaren/artistaren formatua</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Miniplayer-ean eta MediaSession-ean letrekin batera erakusten den pistaren formatua. {t} izenburua da, {a} artista eta {v} bertsioa, esaterako Acoustic, letra-iturriak ematen badu. Bi puntuen artean dagoen testua soilik erakusten da barruko aldagai guztiek balioa dutenean; idatzi \\: puntu soil bat lortzeko. Lerro bakoitza txandaka erakusten da, letra aldatzen den bakoitzean aurrera egiten duelarik</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Letra-lerroaren formatua</string>

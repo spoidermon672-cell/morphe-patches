@@ -119,9 +119,9 @@ Second \"item\" text"</string>
 • قد تظل أرفف Shorts تُظهر أوقات التحميل
 • لا تعمل مع تخطيط Automotive"</string>
   <string name="morphe_hide_video_thumbnail_title">إخفاء صورة الفيديو المصغرة</string>
-  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
+  <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">إخفاء علامات الفيديو</string>
-  <string name="morphe_hide_video_labels_summary">يُخفي العلامات مثل \'مُدبلج تلقائيًا\' / \'مدبلج\', \'يكسب عمولة\', \'أكبر تشجيع\', \'شاهد المستخدمون أيضًا\', \'المنتج (المنتجات)\' و\'قد يعجبك أيضًا\'</string>
+  <string name="morphe_hide_video_labels_summary">يُخفي العلامات مثل \'مُدبلج تلقائيًا\' / \'مدبلج\'، \'يكسب عمولة\'، \'أكبر تشجيع\'، \'جديد\'، \'شاهد المستخدمون أيضًا\'، \'المنتج (المنتجات)\' و\'قد يعجبك أيضًا\'</string>
   <string name="morphe_hide_view_count_title">إخفاء عدد المشاهدات</string>
   <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
   <string name="morphe_hide_view_count_summary">"القيود:
@@ -1423,6 +1423,9 @@ Mistral Nemo هو الخيار الأرخص، بينما توفر Gemma 4 أعل
   <string name="morphe_change_start_page_entry_your_clips">فيديوهاتك</string>
   <!-- layout.shortsnoresume.disableShortsResumingOnStartupPatch -->
   <string name="morphe_disable_shorts_resuming_on_startup_title">تعطيل الاستئناف عند بدء التشغيل</string>
+  <!-- layout.shortsincognito.enableShortsIncognitoScrollingPatch -->
+  <string name="morphe_enable_shorts_incognito_scrolling_title">تفعيل التمرير في وضع التصفح المتخفي</string>
+  <string name="morphe_enable_shorts_incognito_scrolling_summary">يعرض مقاطع Shorts الموصى بها أثناء التصفح المتخفي، دون استخدام سجل المشاهدة الخاص بك</string>
   <!-- layout.shortsplayer.shortsPlayerTypePatch -->
   <string name="morphe_shorts_player_type_title">فتح فيديوهات Shorts باستخدام</string>
   <string name="morphe_shorts_player_type_shorts">مشغل Shorts</string>

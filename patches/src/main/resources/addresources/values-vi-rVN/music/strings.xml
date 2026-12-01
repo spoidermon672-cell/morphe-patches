@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Bật chuyển đổi âm thanh/video</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Thử chuyển đổi giữa Phiên bản âm thanh và Video âm nhạc chính thức</string>
+  <string name="morphe_music_audio_video_switch_no_video">Không tìm thấy video ca nhạc cho bài hát này</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Không tìm thấy bài hát cho video ca nhạc này</string>
   <string name="morphe_music_auto_song_version_title">Luôn phát phiên bản bài hát</string>
   <string name="morphe_music_auto_song_version_summary">Thay thế các video âm nhạc chính thức trong hàng đợi bằng bài hát tương ứng. Yêu cầu cài đặt ứng dụng \'Không phát video âm nhạc\' phải được bật. Các bài hát không có bản khớp chính xác sẽ được giữ nguyên</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Cookie bắt buộc: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPI
   <string name="morphe_music_lyrics_mediasession_summary">Hiển thị dòng hiện tại trên màn hình khóa, Android Auto và Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Hiển thị Lời bài hát trong Miniplayer</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Hiển thị dòng hiện tại trong trình phát nhỏ, với tiêu đề bài hát được chuyển xuống phần phụ đề</string>
+  <string name="morphe_music_lyrics_player_live_title">Hiển thị lời bài hát trực tiếp bên dưới tiêu đề bài hát</string>
+  <string name="morphe_music_lyrics_player_live_summary">Hiển thị bản xem trước karaoke một dòng đồng bộ bên dưới tiêu đề bài hát và nghệ sĩ. Chỉ theo dõi bản dịch đang hoạt động, chỉ phiên âm hoặc chế độ kép</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Đang lấy lời bài hát</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Bài hát đang bắt đầu</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Nhạc đang bắt đầu</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Giới thiệu</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Sẽ bắt đầu sớm</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Nhạc cụ</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Đoạn nghỉ nhạc cụ</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Đoạn nghỉ nhạc</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Nhạc đệm</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Lời nhạc đã kết thúc</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Kết thúc lời bài hát</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Nhạc dạo kết</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Kết bài</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Định dạng tiêu đề bài hát/nghệ sĩ</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Định dạng của bản nhạc được hiển thị cùng với lời bài hát trong miniplayer và MediaSession. {t} là tiêu đề, {a} là nghệ sĩ và {v} là phiên bản, chẳng hạn như Acoustic, khi nguồn lời bài hát cung cấp. Văn bản giữa hai dấu hai chấm chỉ được hiển thị khi mọi biến bên trong nó có giá trị; viết \\: cho dấu hai chấm thông thường. Mỗi dòng được hiển thị lần lượt, chuyển tiếp bất cứ khi nào lời bài hát thay đổi</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Định dạng dòng lời bài hát</string>

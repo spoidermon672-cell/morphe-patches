@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Povolit přepínání audia/videa</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Pokusit se přepínat mezi verzí zvukové stopy a oficiálním hudebním videem</string>
+  <string name="morphe_music_audio_video_switch_no_video">Pro tuto skladbu nebyl nalezen žádný hudební videoklip</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Pro tento hudební videoklip nebyla nalezena žádná skladba</string>
   <string name="morphe_music_auto_song_version_title">Vždy přehrávat verzi skladby</string>
   <string name="morphe_music_auto_song_version_summary">Nahrazuje oficiální hudebná videa ve frontě odpovídající skladbou. Vyžaduje zapnuté nastavení aplikace \"Nepřehrávat hudebná videa\". Skladby bez přesné shody zůstanou nezměněny</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Požadované cookies: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAP
   <string name="morphe_music_lyrics_mediasession_summary">Zobrazuje aktuální řádek na zamykací obrazovce, v Android Auto a přes Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Zobrazovat texty v minipřehrávači</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Zobrazí aktuální řádek v minipřehrávači, přičemž stopa je přesunuta do titulků</string>
+  <string name="morphe_music_lyrics_player_live_title">Zobrazit text písně v reálném čase pod názvem skladby</string>
+  <string name="morphe_music_lyrics_player_live_summary">Zobrazí synchronizovaný jednorádkový karaoke náhled pod názvem skladby a interpretem. Sleduje pouze aktivní překlad, pouze romanizaci nebo duální režim</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Načítání textu písně</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Píseň začíná</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Hudba začíná</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Intro</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Brzy začne</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Instrumentální</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Instrumentální pauza</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Hudební pauza</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Interludium</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Text skončil</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Konec textu</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Instrumentální outro</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Outro</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Formát názvu skladby/umělce</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Formát skladby zobrazené s textem v miniplayeru a MediaSession. {t} je název, {a} je umělec a {v} je verze, např. Acoustic, pokud ji zdroj textu poskytuje. Text mezi dvěma dvojtečkami se zobrazí pouze tehdy, pokud mají všechny proměnné uvnitř hodnotu; pro obyčejnou dvojtečku napište \\:. Každý řádek se zobrazuje postupně a mění se s textem písně</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Formát řádku textu písně</string>

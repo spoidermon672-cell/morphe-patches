@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">აუდიო/ვიდეო გადამრთველის ჩართვა</string>
   <string name="morphe_music_enable_audio_video_switch_summary">სცადეთ აუდიო ტრეკის ვერსიისა და ოფიციალური მუსიკალური ვიდეოს გადართვა</string>
+  <string name="morphe_music_audio_video_switch_no_video">ამ სიმღერისთვის მუსიკალური ვიდეო ვერ მოიძებნა</string>
+  <string name="morphe_music_audio_video_switch_no_audio">ამ მუსიკალური ვიდეოსთვის სიმღერა ვერ მოიძებნა</string>
   <string name="morphe_music_auto_song_version_title">სიმღერის ვერსიის მუდმივი დაკვრა</string>
   <string name="morphe_music_auto_song_version_summary">ნაცვლებს ოფიციალურ მუსიკალურ ვიდეოებს რიგში შესაბამისი სიმღერით. საჭიროებს აპლიკაციის პარამეტრის „ნუ ჩართავ მუსიკალურ ვიდეოებს“ ჩართვას. ტრეკები, რომლებსაც ზუსტი შესაბამისობა არ გააჩნიათ, უცვლელად რჩება</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ crossfade-ის შეჩერებამ მუსიკალური ვ�
   <string name="morphe_music_lyrics_mediasession_summary">აჩვენებს მიმდინარე სტრიქონს ჩაკეტილი ეკრანის, Android Auto-ს და Bluetooth-ის რეჟიმში</string>
   <string name="morphe_music_lyrics_miniplayer_title">აჩვენეთ მინიპლეიერის ტექსტები</string>
   <string name="morphe_music_lyrics_miniplayer_summary">აჩვენებს მიმდინარე ხაზს მინი-პლეიერში, ხოლო ტრეკი გადატანილია ქვესათაურში</string>
+  <string name="morphe_music_lyrics_player_live_title">აჩვენოს სინქრონიზებული ტექსტი ტრეკის სათაურის ქვემოთ</string>
+  <string name="morphe_music_lyrics_player_live_summary">აჩვენებს სინქრონიზებულ ერთხაზიან კარაოკე პრევიუს სულის სათაურისა და შემსრულებლის ქვემოთ. მიჰყვება მხოლოდ აქტიურ თარგმანს, მხოლოდ რომანიზაციას ან ორმაგ რეჟიმს</string>
+  <string name="morphe_music_lyrics_player_live_fetching">ტექსტის ჩატვირთვა</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">სიმღერა იწყება</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">მუსიკა იწყებაonDestroy</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">ინტრო</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">მალე დაიწყება</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">ინსტრუმენტული</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">ინსტრუმენტული პაუზა</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">მუსიკალური პაუზა</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">ინტერლუდია</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">ტექსტი დასრულდა</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">ტექსტის დასასრული</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">ინსტრუმენტული დასასრული</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">დასასრული</string>
   <string name="morphe_music_lyrics_mini_track_format_title">სიმღერის სათაურის/შემსრულებლის ფორმატი</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">ტრეკის ფორმატი, რომელიც ჩანს ტექსტთან ერთად მინიპლეერში და MediaSession-ში. {t} არის სათაური, {a} არის შემსრულებელი და {v} არის ვერსია, მაგალითად Acoustic, თუ ტექსტის წყარო ამის მიწოდებას ახდენს. ორ ორწერტილს შორის მოქცეული ტექსტი ჩანს მხოლოდ მაშინ, როდესაც მასში არსებულ ყველა ცვლადს აქვს მნიშვნელობა; ჩვეულებრივი ორწერტილისთვის გამოიყენეთ \\:. თითოეული ხაზი ჩნდება რიგრიგად, ტექსტის შეცვლისთანავე</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">ტექსტის ხაზის ფორმატი</string>

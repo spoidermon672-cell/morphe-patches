@@ -118,6 +118,8 @@ Second \"item\" text"</string>
   <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
   <string name="morphe_music_enable_audio_video_switch_title">Овозможи прекинувач за аудио/видео</string>
   <string name="morphe_music_enable_audio_video_switch_summary">Обидете се да ги смените аудио верзијата на траката и официјалното музичко видео</string>
+  <string name="morphe_music_audio_video_switch_no_video">Не е пронајден музички спот за оваа песна</string>
+  <string name="morphe_music_audio_video_switch_no_audio">Не е пронајдена песна за овој музички спот</string>
   <string name="morphe_music_auto_song_version_title">Секогаш пуштај ја верзијата на песната</string>
   <string name="morphe_music_auto_song_version_summary">Ги заменува официјалните музички видеа во ретката со одговарачката песна. Потребно е поставката на апликацијата \'Не пуштај музички видеа\' да биде вклучена. Траките без точно совпаѓање остануваат непроменети</string>
   <!-- interaction.downloads.downloadsPatch -->
@@ -769,6 +771,21 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_mediasession_summary">Го прикажува тековниот стих на заклучениот екран, Android Auto и Bluetooth</string>
   <string name="morphe_music_lyrics_miniplayer_title">Прикажи стихови во мини-плеер</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Го прикажува тековниот ред во мини-плејорот, при што траката е преместена во поднасловот</string>
+  <string name="morphe_music_lyrics_player_live_title">Прикажи текст во живо под насловот на траката</string>
+  <string name="morphe_music_lyrics_player_live_summary">Прикажува синхронизиран караоке преглед во една линија под насловот на песната и изведувачот. Следи само активен превод, само романизација или двоен режим</string>
+  <string name="morphe_music_lyrics_player_live_fetching">Преземање текст</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_1">Песната започнува</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_2">Музиката започнува</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_3">Вовед</string>
+  <string name="morphe_music_lyrics_player_live_gap_intro_4">Започнува наскоро</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_1">Инструментално</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">Инструментална пауза</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_3">Музичка пауза</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_4">Интерлудиум</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_1">Текстот заврши</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_2">Крај на текстот</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_3">Инструментален аутро</string>
+  <string name="morphe_music_lyrics_player_live_gap_outro_4">Аутро</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Формат на наслов на песна/изведувач</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Формат на траката прикажана со текстот во Miniplayer-от и MediaSession. {t} е насловот, {a} е изведувачот, а {v} е верзијата, како на пример Acoustic, кога изворот на текстот обезбедува таква. Текстот помеѓу двоеточја се прикажува само кога секоја променлива во него има вредност; напишете \\: за обично двоеточје. Секоја линија се прикажува по ред, менувајќи се кога ќе се промени текстот</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Формат на линија од текстот</string>
