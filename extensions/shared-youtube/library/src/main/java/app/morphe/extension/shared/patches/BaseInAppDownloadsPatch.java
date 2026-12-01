@@ -80,6 +80,7 @@ public class BaseInAppDownloadsPatch {
      * The visionOS streams need no JavaScript challenge, whose unsolved streams the server sends slowly.
      */
     protected static final List<ClientType> DOWNLOAD_CLIENTS = List.of(
+            ClientType.VISIONOS_PIPELOAD,
             ClientType.VISIONOS_1_03,
             ClientType.VISIONOS_1_02,
             ClientType.ANDROID_VR_DASH,
@@ -566,8 +567,7 @@ public class BaseInAppDownloadsPatch {
      * Injection point.
      * <p>
      * Called off the main thread with the player response the app saves a video with.
-     * If the server declines to save the video, or allows it but has no formats the app can save,
-     * the streams are fetched with another client.
+     * Fetches streams using PipeLoad's client, keeping the original response if it cannot be replaced.
      *
      * @param playerResponse Player response proto of the video.
      * @param saveStoryboards If the saved video needs the storyboards, which the seekbar thumbnails are made of.
@@ -595,13 +595,8 @@ public class BaseInAppDownloadsPatch {
                     == OfflineStateAction.OFFLINE_STATE_ACTION_OK_VALUE;
             final int adaptiveFormatsCount = original.getStreamingData().getAdaptiveFormatsCount();
             final int savableFormatsCount = countSavableFormats(original.getStreamingData());
-            if (allowed && adaptiveFormatsCount > 0 && savableFormatsCount > 0) {
-                if (!videoId.isEmpty()) {
-                    SponsorBlockOfflineStorage.fetchAndSaveSegments(videoId);
-                }
-                return null;
-            }
-            if (allowed && adaptiveFormatsCount > 0) {
+            boolean originalSavable = allowed && adaptiveFormatsCount > 0 && savableFormatsCount > 0;
+            if (allowed && adaptiveFormatsCount > 0 && !originalSavable) {
                 Logger.printDebug(() -> "Allowed offline player response has no savable formats, replacing: " + videoId);
             }
 
@@ -611,9 +606,13 @@ public class BaseInAppDownloadsPatch {
             }
 
             StreamingDataRequest.StreamData streams = StreamingDataRequest.fetchRequestForDownload(
-                    videoId, DOWNLOAD_CLIENTS, DOWNLOAD_CLIENTS.get(0)).getStream();
+                    videoId, originalSavable ? List.of(ClientType.VISIONOS_PIPELOAD) : DOWNLOAD_CLIENTS,
+                    ClientType.VISIONOS_PIPELOAD).getStream();
             if (streams == null) {
                 Logger.printDebug(() -> "No streams to save the video with: " + videoId);
+                if (originalSavable) {
+                    SponsorBlockOfflineStorage.fetchAndSaveSegments(videoId);
+                }
                 return null;
             }
 
@@ -666,7 +665,7 @@ public class BaseInAppDownloadsPatch {
 
             SponsorBlockOfflineStorage.fetchAndSaveSegments(videoId);
 
-            Logger.printDebug(() -> "Replaced declined offline player response of: " + videoId
+            Logger.printDebug(() -> "Replaced offline player response of: " + videoId
                     + " savable formats: " + countSavableFormats(builder.getStreamingData())
                     + " of: " + builder.getStreamingData().getAdaptiveFormatsCount());
             return builder.build().toByteArray();
