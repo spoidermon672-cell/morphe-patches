@@ -11,6 +11,7 @@
 package app.morphe.extension.shared.spoof.requests;
 
 import static app.morphe.extension.shared.StringRef.str;
+import static app.morphe.extension.shared.patches.AppCheckPatch.IS_YOUTUBE_MUSIC;
 
 import android.net.Uri;
 import android.util.Base64;
@@ -28,6 +29,7 @@ import java.net.HttpURLConnection;
 import java.net.SocketTimeoutException;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
@@ -83,7 +85,8 @@ public class StreamingDataRequest {
                              ClientType client, boolean signedIn) {
     }
 
-    private static volatile ClientType[] clientOrderToUse = ClientType.values();
+    private static volatile ClientType[] clientOrderToUse = Arrays.stream(ClientType.values())
+            .filter(client -> client != ClientType.VISIONOS_PIPELOAD).toArray(ClientType[]::new);
 
     public static void setClientOrderToUse(List<ClientType> availableClients, ClientType preferredClient) {
         List<ClientType> orderToUse = buildClientOrder(availableClients, preferredClient);
@@ -640,7 +643,8 @@ public class StreamingDataRequest {
                                           String videoId,
                                           String authorization,
                                           boolean showErrorToasts,
-                                          boolean includeVideoDetails) {
+                                          boolean includeVideoDetails,
+                                          @Nullable String contentPlaybackNonce) {
         Utils.verifyOffMainThread();
 
         Objects.requireNonNull(clientType);
@@ -658,7 +662,7 @@ public class StreamingDataRequest {
                     : null;
 
             HttpURLConnection connection = PlayerRoutes.getPlayerResponseConnectionFromRoute(
-                    clientType, includeVideoDetails, webSignInHeaders != null);
+                    clientType, includeVideoDetails, webSignInHeaders != null, videoId, contentPlaybackNonce);
             connection.setConnectTimeout(HTTP_TIMEOUT_MILLISECONDS);
             connection.setReadTimeout(HTTP_TIMEOUT_MILLISECONDS);
 
@@ -749,7 +753,7 @@ public class StreamingDataRequest {
             // Only 'X-GOOG-API-FORMAT-VERSION = 2' can have a proto response.
             connection.setRequestProperty(API_FORMAT_VERSION_HEADER, "2");
 
-            String innerTubeBody = PlayerRoutes.createInnertubeBody(clientType, videoId, visitorId);
+            String innerTubeBody = PlayerRoutes.createInnertubeBody(clientType, videoId, visitorId, contentPlaybackNonce);
             byte[] requestBody = innerTubeBody.getBytes(StandardCharsets.UTF_8);
             connection.setFixedLengthStreamingMode(requestBody.length);
             connection.getOutputStream().write(requestBody);
@@ -797,7 +801,8 @@ public class StreamingDataRequest {
     @Nullable
     private static StreamData buildPlayerResponseBuffer(ClientType clientType,
                                                         HttpURLConnection connection,
-                                                        String videoId) {
+                                                        String videoId,
+                                                        @Nullable String contentPlaybackNonce) {
         if (connection == null) {
             return null;
         }
@@ -889,7 +894,18 @@ public class StreamingDataRequest {
                 }
             }
 
-            if (clientType.requireJS) {
+            if (contentPlaybackNonce != null) {
+                StreamingData prepared = PipeLoadStreams.prepare(streamingData, contentPlaybackNonce, IS_YOUTUBE_MUSIC,
+                        data -> {
+                            StreamingData.Builder result = JavaScriptManager.getDeobfuscatedStreamingData(data, "", false);
+                            return result == null ? null : result.build();
+                        });
+                if (prepared == null) {
+                    Logger.printDebug(() -> "PipeLoad client has no usable audio streams for: " + videoId);
+                    return null;
+                }
+                responseBuilder.setStreamingData(prepared);
+            } else if (clientType.requireJS) {
                 String poToken = clientType.requirePoToken
                         ? PoTokenManager.getStreamingPoToken(clientType, videoId)
                         : "";
@@ -1105,16 +1121,19 @@ public class StreamingDataRequest {
                 WebsiteSession.start(videoId, clientType);
             }
 
+            String contentPlaybackNonce = isDownload && clientType == ClientType.VISIONOS_PIPELOAD
+                    ? PipeLoadStreams.newNonce(12) : null;
             HttpURLConnection connection =
-                    send(clientType, videoId, authorization, showErrorToast, includeVideoDetails);
+                    send(clientType, videoId, authorization, showErrorToast, includeVideoDetails, contentPlaybackNonce);
             fallbackWithTVDashOnThread.set(false);
             newVisitorIdOnThread.set(false);
-            StreamData streamingData = buildPlayerResponseBuffer(clientType, connection, videoId);
+            StreamData streamingData = buildPlayerResponseBuffer(clientType, connection, videoId, contentPlaybackNonce);
 
             for (int attempt = 1; attempt < VISITOR_ID_ATTEMPTS && Boolean.TRUE.equals(newVisitorIdOnThread.get()); attempt++) {
                 newVisitorIdOnThread.set(false);
                 streamingData = buildPlayerResponseBuffer(clientType,
-                        send(clientType, videoId, authorization, showErrorToast, includeVideoDetails), videoId);
+                        send(clientType, videoId, authorization, showErrorToast, includeVideoDetails, contentPlaybackNonce),
+                        videoId, contentPlaybackNonce);
             }
             newVisitorIdOnThread.set(false);
 
@@ -1123,8 +1142,8 @@ public class StreamingDataRequest {
                 fallbackWithTVDashOnThread.set(false);
                 clientType = ClientType.TV_DASH;
                 HttpURLConnection fallBackConnection =
-                        send(clientType, videoId, authorization, showErrorToast, includeVideoDetails);
-                streamingData = buildPlayerResponseBuffer(clientType, fallBackConnection, videoId);
+                        send(clientType, videoId, authorization, showErrorToast, includeVideoDetails, null);
+                streamingData = buildPlayerResponseBuffer(clientType, fallBackConnection, videoId, null);
             }
 
             final ClientType resultClientType = clientType;
